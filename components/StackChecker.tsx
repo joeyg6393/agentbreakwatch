@@ -445,14 +445,14 @@ export function StackChecker({
           <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-950/90 px-3 py-2 font-mono text-[11px] text-zinc-400">
             <span>
               Run in terminal or IDE MCP:{" "}
-              <code className="text-emerald-300">npx -y github:joeyg6393/agentbreakwatch-mcp</code>
+              <code className="text-emerald-300">npx -y agentbreakwatch-mcp</code>
             </span>
             <button
               type="button"
-              onClick={() => copyText("npx -y github:joeyg6393/agentbreakwatch-mcp")}
+              onClick={() => copyText("npx -y agentbreakwatch-mcp")}
               className="rounded border border-zinc-700 bg-zinc-900 px-2 py-0.5 text-[10px] text-emerald-400 hover:bg-zinc-800"
             >
-              {copiedCmd === "npx -y github:joeyg6393/agentbreakwatch-mcp" ? "Copied!" : "Copy npx"}
+              {copiedCmd === "npx -y agentbreakwatch-mcp" ? "Copied!" : "Copy npx"}
             </button>
           </div>
         </div>

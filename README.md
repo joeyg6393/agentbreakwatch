@@ -6,6 +6,7 @@ Automated breaking-change alerts, MCP `tools/list` schema drift tracking, and co
 - **Interactive Stack Checker:** [https://agentbreakwatch.com/check](https://agentbreakwatch.com/check)
 - **October 2026 Volatility & Drift Report:** [https://agentbreakwatch.com/drift-report](https://agentbreakwatch.com/drift-report)
 - **Remote Streamable HTTP MCP Server:** `https://agentbreakwatch.com/api/mcp`
+- **Local stdio MCP Server (npm):** `npx -y agentbreakwatch-mcp`
 - **Standalone MCP Package Repo:** [https://github.com/joeyg6393/agentbreakwatch-mcp](https://github.com/joeyg6393/agentbreakwatch-mcp)
 
 ## Features
