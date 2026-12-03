@@ -55,6 +55,26 @@ export function Footer() {
                   Sponsor the Weekly Digest
                 </Link>
               </li>
+              <li>
+                <a
+                  href="https://glama.ai/mcp/connectors/io.github.joeyg6393/agentbreakwatch-mcp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white"
+                >
+                  Glama MCP connector
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://glama.ai/mcp/servers/joeyg6393/agentbreakwatch-mcp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white"
+                >
+                  Glama MCP server listing
+                </a>
+              </li>
             </ul>
           </div>
 
