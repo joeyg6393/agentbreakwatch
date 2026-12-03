@@ -82,6 +82,7 @@ export function StackChecker({
 
   const [input, setInput] = useState<string>(initialText);
   const [email, setEmail] = useState<string>("");
+  const [website, setWebsite] = useState("");
   const [subStatus, setSubStatus] = useState<{
     loading: boolean;
     confirmed: boolean;
@@ -125,7 +126,8 @@ export function StackChecker({
           email,
           plan: "free",
           source: "check-audit-inline",
-          packages: pkgs
+          packages: pkgs,
+          website
         })
       });
       const data = await res.json();
@@ -295,6 +297,22 @@ export function StackChecker({
                 </div>
               ) : (
                 <form onSubmit={handleWatchStack} className="space-y-2.5">
+                  <div
+                    aria-hidden="true"
+                    style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}
+                  >
+                    <label>
+                      Website
+                      <input
+                        type="text"
+                        name="website"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={website}
+                        onChange={(e) => setWebsite(e.target.value)}
+                      />
+                    </label>
+                  </div>
                   <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                     <div>
                       <div className="font-mono text-xs font-bold text-white">

@@ -19,6 +19,7 @@ export function DigestBanner({
   packages?: string[];
 }) {
   const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState("");
   const [state, setState] = useState<{
     loading: boolean;
     confirmed: boolean;
@@ -46,7 +47,8 @@ export function DigestBanner({
           packages:
             packages && packages.length > 0
               ? packages
-              : ["openai", "@modelcontextprotocol/sdk", "ai", "@playwright/mcp", "fastmcp"]
+              : ["openai", "@modelcontextprotocol/sdk", "ai", "@playwright/mcp", "fastmcp"],
+          website
         })
       });
       const data = await res.json();
@@ -104,6 +106,22 @@ export function DigestBanner({
           onSubmit={handleSubmit}
           className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between"
         >
+          <div
+            aria-hidden="true"
+            style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}
+          >
+            <label>
+              Website
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                value={website}
+                onChange={(e) => setWebsite(e.target.value)}
+              />
+            </label>
+          </div>
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded border border-emerald-500/40 bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-emerald-300">

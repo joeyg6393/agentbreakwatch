@@ -6,6 +6,7 @@ import { CheckoutLink } from "@/components/CheckoutLink";
 export function StickyDigestBar() {
   const [dismissed, setDismissed] = useState(false);
   const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState("");
   const [state, setState] = useState<{
     loading: boolean;
     confirmed: boolean;
@@ -51,7 +52,8 @@ export function StickyDigestBar() {
           email,
           plan: "free",
           source: "sticky-footer-bar",
-          packages: ["openai", "@modelcontextprotocol/sdk", "ai", "@playwright/mcp", "fastmcp"]
+          packages: ["openai", "@modelcontextprotocol/sdk", "ai", "@playwright/mcp", "fastmcp"],
+          website
         })
       });
       const data = await res.json();
@@ -122,6 +124,22 @@ export function StickyDigestBar() {
 
             <div className="flex items-center gap-2">
               <form onSubmit={handleSubmit} className="flex items-center gap-2 w-full sm:w-auto">
+                <div
+                  aria-hidden="true"
+                  style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}
+                >
+                  <label>
+                    Website
+                    <input
+                      type="text"
+                      name="website"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={website}
+                      onChange={(e) => setWebsite(e.target.value)}
+                    />
+                  </label>
+                </div>
                 <input
                   type="email"
                   required

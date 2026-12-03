@@ -28,6 +28,7 @@ export function SubscribeBox({
 }) {
   const [email, setEmail] = useState("");
   const [webhookUrl, setWebhookUrl] = useState("");
+  const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<{
     loading: boolean;
     msg: string;
@@ -62,7 +63,8 @@ export function SubscribeBox({
           plan: defaultPlan,
           source,
           packages: resolvedPackages,
-          webhookUrl
+          webhookUrl,
+          website
         })
       });
       const data = await res.json();
@@ -144,6 +146,22 @@ export function SubscribeBox({
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-2">
+              <div
+                aria-hidden="true"
+                style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}
+              >
+                <label>
+                  Website
+                  <input
+                    type="text"
+                    name="website"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={website}
+                    onChange={(e) => setWebsite(e.target.value)}
+                  />
+                </label>
+              </div>
               <div className="flex flex-col gap-2 sm:flex-row">
                 <input
                   type="email"
