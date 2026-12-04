@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:44:56.234Z",
+ "generatedAt": "2026-12-04T13:39:25.577Z",
  "windowDays": 180,
  "items": {
   "openai-node": {
@@ -364,6 +364,10 @@
   },
   "anthropic-sdk-ts": {
    "versions": [
+    {
+     "version": "1.17.0",
+     "publishedAt": "2026-12-03T18:40:02.573Z"
+    },
     {
      "version": "1.16.0",
      "publishedAt": "2026-12-01T16:45:47.204Z"
@@ -784,6 +788,14 @@
   },
   "vercel-ai-sdk": {
    "versions": [
+    {
+     "version": "7.1.0",
+     "publishedAt": "2026-12-03T20:38:18.299Z"
+    },
+    {
+     "version": "7.0.189",
+     "publishedAt": "2026-12-03T19:44:31.448Z"
+    },
     {
      "version": "6.0.342",
      "publishedAt": "2026-12-02T23:43:31.138Z"
@@ -2589,6 +2601,10 @@
   "ai-sdk-openai": {
    "versions": [
     {
+     "version": "4.0.129",
+     "publishedAt": "2026-12-03T19:43:54.944Z"
+    },
+    {
      "version": "4.0.128",
      "publishedAt": "2026-12-02T23:35:08.383Z"
     },
@@ -3613,6 +3629,10 @@
   "ai-sdk-anthropic": {
    "versions": [
     {
+     "version": "4.0.114",
+     "publishedAt": "2026-12-03T19:40:28.298Z"
+    },
+    {
      "version": "4.0.113",
      "publishedAt": "2026-12-01T17:05:21.288Z"
     },
@@ -4512,6 +4532,10 @@
   },
   "langchain-core-js": {
    "versions": [
+    {
+     "version": "1.5.2",
+     "publishedAt": "2026-12-03T18:51:25.152Z"
+    },
     {
      "version": "1.5.1",
      "publishedAt": "2026-11-24T03:51:37.229Z"
@@ -6593,6 +6617,10 @@
   "anthropic-python": {
    "versions": [
     {
+     "version": "2.17.0",
+     "publishedAt": "2026-12-03T18:31:49.388097Z"
+    },
+    {
      "version": "2.16.0",
      "publishedAt": "2026-12-01T16:39:39.970094Z"
     },
@@ -7300,6 +7328,14 @@
   },
   "crewai-python": {
    "versions": [
+    {
+     "version": "1.15.49.dev20261204",
+     "publishedAt": "2026-12-04T06:11:08.825328Z"
+    },
+    {
+     "version": "1.15.49",
+     "publishedAt": "2026-12-03T23:21:14.122880Z"
+    },
     {
      "version": "1.15.48.dev20261203",
      "publishedAt": "2026-12-03T06:14:38.801172Z"
@@ -8552,6 +8588,14 @@
   },
   "litellm-python": {
    "versions": [
+    {
+     "version": "1.114.0.dev1",
+     "publishedAt": "2026-12-04T02:26:53.922685Z"
+    },
+    {
+     "version": "1.108.24",
+     "publishedAt": "2026-12-03T20:28:39.648163Z"
+    },
     {
      "version": "1.112.1",
      "publishedAt": "2026-12-02T21:32:45.779020Z"
@@ -10555,6 +10599,14 @@
   "sentry-mcp": {
    "versions": [
     {
+     "version": "4.0.1",
+     "publishedAt": "2026-12-04T08:09:41.461Z"
+    },
+    {
+     "version": "4.0.0",
+     "publishedAt": "2026-12-04T06:32:17.216Z"
+    },
+    {
      "version": "0.51.0",
      "publishedAt": "2026-11-24T17:53:42.905Z"
     },
@@ -11381,6 +11433,10 @@
   "upstash-mcp": {
    "versions": [
     {
+     "version": "0.5.0",
+     "publishedAt": "2026-12-04T08:43:32.180Z"
+    },
+    {
      "version": "0.4.1",
      "publishedAt": "2026-11-20T07:03:37.818Z"
     },
@@ -11432,6 +11488,10 @@
   },
   "context7-mcp": {
    "versions": [
+    {
+     "version": "4.9.4",
+     "publishedAt": "2026-12-04T11:40:25.343Z"
+    },
     {
      "version": "4.9.3",
      "publishedAt": "2026-12-03T11:09:07.446Z"
@@ -12009,6 +12069,14 @@
   },
   "mcp-remote": {
    "versions": [
+    {
+     "version": "0.17.4",
+     "publishedAt": "2026-12-03T20:00:33.546Z"
+    },
+    {
+     "version": "0.17.3",
+     "publishedAt": "2026-12-03T19:55:42.541Z"
+    },
     {
      "version": "0.17.2",
      "publishedAt": "2026-11-28T07:53:11.582Z"
@@ -12642,6 +12710,10 @@
   },
   "claude-code-cli": {
    "versions": [
+    {
+     "version": "2.1.336",
+     "publishedAt": "2026-12-03T18:09:26.098Z"
+    },
     {
      "version": "2.1.335",
      "publishedAt": "2026-12-02T21:54:01.311Z"
@@ -13374,6 +13446,18 @@
   },
   "openai-codex-cli": {
    "versions": [
+    {
+     "version": "0.174.0-win32-x64",
+     "publishedAt": "2026-12-04T02:18:15.582Z"
+    },
+    {
+     "version": "0.174.0-linux-x64",
+     "publishedAt": "2026-12-04T02:17:15.887Z"
+    },
+    {
+     "version": "0.174.0",
+     "publishedAt": "2026-12-04T02:12:08.941Z"
+    },
     {
      "version": "0.173.0-win32-x64",
      "publishedAt": "2026-12-02T02:27:31.416Z"
@@ -14299,6 +14383,10 @@
   "anthropic-claude-agent-sdk": {
    "versions": [
     {
+     "version": "0.3.336",
+     "publishedAt": "2026-12-03T18:12:15.939Z"
+    },
+    {
      "version": "0.3.335",
      "publishedAt": "2026-12-02T21:55:58.292Z"
     },
@@ -15030,6 +15118,10 @@
   },
   "ai-sdk-mcp": {
    "versions": [
+    {
+     "version": "2.0.110",
+     "publishedAt": "2026-12-03T19:38:19.103Z"
+    },
     {
      "version": "1.0.108",
      "publishedAt": "2026-12-02T23:40:56.583Z"
@@ -18549,6 +18641,14 @@
   "posthog-mcp": {
    "versions": [
     {
+     "version": "1.13.0",
+     "publishedAt": "2026-12-04T12:07:58.126Z"
+    },
+    {
+     "version": "1.12.0",
+     "publishedAt": "2026-12-04T10:45:25.271Z"
+    },
+    {
      "version": "1.11.0",
      "publishedAt": "2026-12-03T11:30:35.403Z"
     },
@@ -19373,6 +19473,10 @@
   "zereight-mcp-gitlab": {
    "versions": [
     {
+     "version": "3.1.2",
+     "publishedAt": "2026-12-03T13:47:16.532Z"
+    },
+    {
      "version": "3.1.1",
      "publishedAt": "2026-12-02T01:59:55.476Z"
     },
@@ -19920,6 +20024,10 @@
   },
   "azure-devops-mcp": {
    "versions": [
+    {
+     "version": "2.11.1-nightly.20261203",
+     "publishedAt": "2026-12-03T22:11:55.078Z"
+    },
     {
      "version": "2.11.1-nightly.20261202",
      "publishedAt": "2026-12-02T22:12:47.561Z"
@@ -21113,6 +21221,10 @@
   "sap-ux-fiori-mcp-server": {
    "versions": [
     {
+     "version": "1.18.7",
+     "publishedAt": "2026-12-04T13:02:45.459Z"
+    },
+    {
      "version": "1.18.6",
      "publishedAt": "2026-12-03T03:15:29.771Z"
     },
@@ -21852,6 +21964,10 @@
   },
   "n8n-mcp": {
    "versions": [
+    {
+     "version": "2.106.0",
+     "publishedAt": "2026-12-03T15:23:19.078Z"
+    },
     {
      "version": "2.105.0",
      "publishedAt": "2026-12-03T12:55:33.397Z"
@@ -23469,6 +23585,22 @@
   "kubb-mcp": {
    "versions": [
     {
+     "version": "5.31.0",
+     "publishedAt": "2026-12-04T12:06:24.173Z"
+    },
+    {
+     "version": "5.30.1",
+     "publishedAt": "2026-12-03T22:02:49.109Z"
+    },
+    {
+     "version": "5.29.5",
+     "publishedAt": "2026-12-03T20:36:52.982Z"
+    },
+    {
+     "version": "5.30.0",
+     "publishedAt": "2026-12-03T20:35:27.537Z"
+    },
+    {
      "version": "5.29.4",
      "publishedAt": "2026-12-03T09:47:57.690Z"
     },
@@ -24164,6 +24296,18 @@
   },
   "hostinger-mcp": {
    "versions": [
+    {
+     "version": "6.10.0",
+     "publishedAt": "2026-12-04T12:13:19.800Z"
+    },
+    {
+     "version": "6.9.3",
+     "publishedAt": "2026-12-04T11:54:47.905Z"
+    },
+    {
+     "version": "6.9.2",
+     "publishedAt": "2026-12-04T11:12:53.234Z"
+    },
     {
      "version": "6.9.1",
      "publishedAt": "2026-12-03T10:07:26.900Z"
@@ -25969,6 +26113,18 @@
   "n8n-mcp-apps": {
    "versions": [
     {
+     "version": "1.4.2",
+     "publishedAt": "2026-12-04T08:16:45.108Z"
+    },
+    {
+     "version": "1.5.2",
+     "publishedAt": "2026-12-04T08:16:00.881Z"
+    },
+    {
+     "version": "0.27.7",
+     "publishedAt": "2026-12-04T08:14:55.365Z"
+    },
+    {
      "version": "0.27.6",
      "publishedAt": "2026-12-02T08:15:58.061Z"
     },
@@ -27009,6 +27165,42 @@
   },
   "productbrain-mcp": {
    "versions": [
+    {
+     "version": "0.0.1-beta.17554",
+     "publishedAt": "2026-12-04T12:56:32.017Z"
+    },
+    {
+     "version": "0.0.1-beta.17550",
+     "publishedAt": "2026-12-04T12:27:02.394Z"
+    },
+    {
+     "version": "0.0.1-beta.17549",
+     "publishedAt": "2026-12-04T12:10:10.244Z"
+    },
+    {
+     "version": "0.0.1-beta.17528",
+     "publishedAt": "2026-12-03T21:43:16.201Z"
+    },
+    {
+     "version": "0.0.1-beta.17519",
+     "publishedAt": "2026-12-03T19:28:56.997Z"
+    },
+    {
+     "version": "0.0.1-beta.17511",
+     "publishedAt": "2026-12-03T16:28:41.033Z"
+    },
+    {
+     "version": "0.0.1-beta.17506",
+     "publishedAt": "2026-12-03T15:09:52.627Z"
+    },
+    {
+     "version": "0.0.1-beta.17505",
+     "publishedAt": "2026-12-03T14:54:57.817Z"
+    },
+    {
+     "version": "0.0.1-beta.17497",
+     "publishedAt": "2026-12-03T13:59:30.484Z"
+    },
     {
      "version": "0.0.1-beta.17496",
      "publishedAt": "2026-12-03T13:41:58.281Z"
@@ -36078,6 +36270,10 @@
   "mcpjam-sdk": {
    "versions": [
     {
+     "version": "12.2.0",
+     "publishedAt": "2026-12-04T09:12:15.761Z"
+    },
+    {
      "version": "12.1.2",
      "publishedAt": "2026-12-03T02:13:18.742Z"
     },
@@ -39390,6 +39586,18 @@
   "cloudbase-cloudbase-mcp": {
    "versions": [
     {
+     "version": "2.38.3",
+     "publishedAt": "2026-12-04T13:12:27.156Z"
+    },
+    {
+     "version": "2.38.2",
+     "publishedAt": "2026-12-04T10:52:07.012Z"
+    },
+    {
+     "version": "2.38.1",
+     "publishedAt": "2026-12-04T09:43:41.599Z"
+    },
+    {
      "version": "2.38.0",
      "publishedAt": "2026-12-02T08:57:04.474Z"
     },
@@ -40597,6 +40805,10 @@
   },
   "browserstack-mcp-server": {
    "versions": [
+    {
+     "version": "2.9.1",
+     "publishedAt": "2026-12-04T13:15:20.178Z"
+    },
     {
      "version": "2.9.0",
      "publishedAt": "2026-11-30T08:39:28.004Z"
@@ -43593,6 +43805,14 @@
   },
   "freee-mcp": {
    "versions": [
+    {
+     "version": "0.39.4",
+     "publishedAt": "2026-12-04T05:24:34.941Z"
+    },
+    {
+     "version": "0.39.3",
+     "publishedAt": "2026-12-04T02:00:40.400Z"
+    },
     {
      "version": "0.39.2",
      "publishedAt": "2026-12-03T04:41:28.245Z"
@@ -47430,6 +47650,10 @@
   "frontmcp-sdk": {
    "versions": [
     {
+     "version": "1.15.2",
+     "publishedAt": "2026-12-04T02:47:03.497Z"
+    },
+    {
      "version": "1.15.1",
      "publishedAt": "2026-12-03T02:00:39.855Z"
     },
@@ -48441,6 +48665,10 @@
   },
   "ssh-mcp": {
    "versions": [
+    {
+     "version": "2.31.0",
+     "publishedAt": "2026-12-03T19:47:30.179Z"
+    },
     {
      "version": "2.30.0",
      "publishedAt": "2026-12-01T00:02:55.581Z"
@@ -52606,6 +52834,18 @@
   "agentistics-mcp": {
    "versions": [
     {
+     "version": "2.250.0",
+     "publishedAt": "2026-12-04T03:10:58.662Z"
+    },
+    {
+     "version": "2.249.0",
+     "publishedAt": "2026-12-03T21:06:06.258Z"
+    },
+    {
+     "version": "2.248.4",
+     "publishedAt": "2026-12-03T15:47:38.317Z"
+    },
+    {
      "version": "2.248.3",
      "publishedAt": "2026-12-03T08:00:57.688Z"
     },
@@ -55842,6 +56082,18 @@
   "qase-mcp-server": {
    "versions": [
     {
+     "version": "3.5.7",
+     "publishedAt": "2026-12-04T12:15:56.145Z"
+    },
+    {
+     "version": "3.5.6",
+     "publishedAt": "2026-12-04T11:35:25.766Z"
+    },
+    {
+     "version": "3.5.5",
+     "publishedAt": "2026-12-04T09:36:55.021Z"
+    },
+    {
      "version": "3.5.4",
      "publishedAt": "2026-12-03T12:38:52.392Z"
     },
@@ -56774,6 +57026,46 @@
   },
   "aventurevc-mcp-server": {
    "versions": [
+    {
+     "version": "0.8.556",
+     "publishedAt": "2026-12-04T09:34:51.757Z"
+    },
+    {
+     "version": "0.8.555",
+     "publishedAt": "2026-12-04T06:40:06.095Z"
+    },
+    {
+     "version": "0.8.554",
+     "publishedAt": "2026-12-04T05:57:01.062Z"
+    },
+    {
+     "version": "0.8.553",
+     "publishedAt": "2026-12-04T05:24:40.111Z"
+    },
+    {
+     "version": "0.8.552",
+     "publishedAt": "2026-12-04T04:39:09.006Z"
+    },
+    {
+     "version": "0.8.551",
+     "publishedAt": "2026-12-04T00:11:43.351Z"
+    },
+    {
+     "version": "0.8.550",
+     "publishedAt": "2026-12-03T18:14:19.865Z"
+    },
+    {
+     "version": "0.8.549",
+     "publishedAt": "2026-12-03T15:17:26.669Z"
+    },
+    {
+     "version": "0.8.548",
+     "publishedAt": "2026-12-03T14:43:46.932Z"
+    },
+    {
+     "version": "0.8.547",
+     "publishedAt": "2026-12-03T13:55:14.754Z"
+    },
     {
      "version": "0.8.546",
      "publishedAt": "2026-12-03T12:00:33.154Z"
