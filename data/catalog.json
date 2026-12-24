@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:36:35.838Z",
+  "generatedAt": "2026-12-24T13:41:40.187Z",
   "totalTracked": 257,
   "sdkCount": 32,
   "mcpCount": 225,
@@ -310,9 +310,21 @@
       "migrationBefore": "const result = await generateText({\n  model: openai(\"gpt-4o\"),\n  maxSteps: 5,\n  tools: { weather: tool({ parameters: z.object({ city: z.string() }), execute }) }\n});",
       "migrationAfter": "const result = await generateText({\n  model: openai(\"gpt-5\"),\n  stopWhen: stepCountIs(5),\n  tools: { weather: tool({ inputSchema: z.object({ city: z.string() }), execute }) }\n});",
       "description": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and video for any model via Vercel AI Gateway or direct provider packages.",
-      "latestVersion": "7.1.18",
-      "latestPublishedAt": "2026-12-22T15:46:24.591Z",
+      "latestVersion": "7.1.20",
+      "latestPublishedAt": "2026-12-23T22:13:08.292Z",
       "recentVersions": [
+        {
+          "version": "6.0.353",
+          "publishedAt": "2026-12-23T22:19:39.699Z"
+        },
+        {
+          "version": "7.1.20",
+          "publishedAt": "2026-12-23T22:13:08.292Z"
+        },
+        {
+          "version": "7.1.19",
+          "publishedAt": "2026-12-23T19:44:37.254Z"
+        },
         {
           "version": "7.1.18",
           "publishedAt": "2026-12-22T15:46:24.591Z"
@@ -324,18 +336,6 @@
         {
           "version": "6.0.352",
           "publishedAt": "2026-12-21T20:41:15.957Z"
-        },
-        {
-          "version": "7.1.17",
-          "publishedAt": "2026-12-21T20:24:04.470Z"
-        },
-        {
-          "version": "7.1.16",
-          "publishedAt": "2026-12-20T23:40:21.841Z"
-        },
-        {
-          "version": "5.0.302",
-          "publishedAt": "2026-12-20T23:37:17.323Z"
         }
       ],
       "releasesLast90d": 188,
@@ -343,7 +343,7 @@
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/ai",
       "githubUrl": "https://github.com/vercel/ai",
-      "installCommand": "npm install ai@7.1.18",
+      "installCommand": "npm install ai@7.1.20",
       "stabilityScore": 70,
       "stabilityGrade": "C+"
     },
@@ -366,9 +366,17 @@
       "migrationBefore": "const model = openai(\"gpt-4o\", { structuredOutputs: true });",
       "migrationAfter": "const model = openai.responses(\"gpt-5\");",
       "description": "OpenAI provider for the AI SDK - use OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
-      "latestVersion": "4.0.143",
-      "latestPublishedAt": "2026-12-21T20:18:21.811Z",
+      "latestVersion": "4.0.144",
+      "latestPublishedAt": "2026-12-23T19:42:55.091Z",
       "recentVersions": [
+        {
+          "version": "3.0.151",
+          "publishedAt": "2026-12-23T22:19:11.426Z"
+        },
+        {
+          "version": "4.0.144",
+          "publishedAt": "2026-12-23T19:42:55.091Z"
+        },
         {
           "version": "4.0.143",
           "publishedAt": "2026-12-21T20:18:21.811Z"
@@ -384,22 +392,14 @@
         {
           "version": "4.0.140",
           "publishedAt": "2026-12-17T22:59:27.161Z"
-        },
-        {
-          "version": "4.0.139",
-          "publishedAt": "2026-12-17T16:47:06.251Z"
-        },
-        {
-          "version": "4.0.138",
-          "publishedAt": "2026-12-17T05:01:26.430Z"
         }
       ],
-      "releasesLast90d": 117,
+      "releasesLast90d": 116,
       "dependenciesCount": 2,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@ai-sdk/openai",
       "githubUrl": "https://github.com/vercel/ai",
-      "installCommand": "npm install @ai-sdk/openai@4.0.143",
+      "installCommand": "npm install @ai-sdk/openai@4.0.144",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -421,9 +421,13 @@
       "migrationBefore": "const model = anthropic(\"claude-3-7-sonnet-20250219\", { sendReasoning: true });",
       "migrationAfter": "const result = await generateText({\n  model: anthropic(\"claude-sonnet-4-5\"),\n  providerOptions: { anthropic: { thinking: { type: \"enabled\", budgetTokens: 4000 } } }\n});",
       "description": "Anthropic provider for the AI SDK - use Claude models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
-      "latestVersion": "4.0.127",
-      "latestPublishedAt": "2026-12-21T20:18:30.467Z",
+      "latestVersion": "4.0.128",
+      "latestPublishedAt": "2026-12-23T19:42:35.782Z",
       "recentVersions": [
+        {
+          "version": "4.0.128",
+          "publishedAt": "2026-12-23T19:42:35.782Z"
+        },
         {
           "version": "3.0.150",
           "publishedAt": "2026-12-21T23:20:38.640Z"
@@ -443,10 +447,6 @@
         {
           "version": "4.0.126",
           "publishedAt": "2026-12-20T23:38:18.851Z"
-        },
-        {
-          "version": "4.0.125",
-          "publishedAt": "2026-12-17T22:59:06.704Z"
         }
       ],
       "releasesLast90d": 102,
@@ -454,7 +454,7 @@
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@ai-sdk/anthropic",
       "githubUrl": "https://github.com/vercel/ai",
-      "installCommand": "npm install @ai-sdk/anthropic@4.0.127",
+      "installCommand": "npm install @ai-sdk/anthropic@4.0.128",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -563,7 +563,7 @@
           "publishedAt": "2026-12-10T01:08:19.442Z"
         }
       ],
-      "releasesLast90d": 24,
+      "releasesLast90d": 23,
       "dependenciesCount": 4,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@langchain/langgraph",
@@ -675,7 +675,7 @@
           "publishedAt": "2026-12-02T12:38:55.348Z"
         }
       ],
-      "releasesLast90d": 99,
+      "releasesLast90d": 98,
       "dependenciesCount": 31,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@mastra/core",
@@ -1183,7 +1183,7 @@
           "publishedAt": "2026-12-12T00:19:31.292581Z"
         }
       ],
-      "releasesLast90d": 34,
+      "releasesLast90d": 33,
       "dependenciesCount": 10,
       "license": "Apache-2.0",
       "registryUrl": "https://pypi.org/project/fastmcp/",
@@ -1271,8 +1271,12 @@
       "migrationAfter": "from crewai.tools import tool\n@tool(\"search\")\ndef search(q: str) -> str:\n    \"\"\"Search query\"\"\"\n    return q",
       "description": "Cutting-edge framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
       "latestVersion": "1.15.54",
-      "latestPublishedAt": "2026-12-23T06:10:08.911493Z",
+      "latestPublishedAt": "2026-12-24T06:10:10.867698Z",
       "recentVersions": [
+        {
+          "version": "1.15.54.dev20261224",
+          "publishedAt": "2026-12-24T06:10:10.867698Z"
+        },
         {
           "version": "1.15.54.dev20261223",
           "publishedAt": "2026-12-23T06:10:08.911493Z"
@@ -1292,10 +1296,6 @@
         {
           "version": "1.15.54.dev20261219",
           "publishedAt": "2026-12-19T06:09:13.097830Z"
-        },
-        {
-          "version": "1.15.54",
-          "publishedAt": "2026-12-19T01:13:42.169936Z"
         }
       ],
       "releasesLast90d": 106,
@@ -1355,7 +1355,7 @@
           "publishedAt": "2026-12-09T01:14:24.797674Z"
         }
       ],
-      "releasesLast90d": 40,
+      "releasesLast90d": 39,
       "dependenciesCount": 34,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/pydantic-ai/",
@@ -1385,8 +1385,12 @@
       "migrationAfter": "res = litellm.completion(model=\"anthropic/claude-sonnet-4-5\", messages=msgs, tools=tools)",
       "description": "Library to easily interface with LLM API providers",
       "latestVersion": "1.115.0",
-      "latestPublishedAt": "2026-12-23T04:55:09.988889Z",
+      "latestPublishedAt": "2026-12-23T23:06:11.979851Z",
       "recentVersions": [
+        {
+          "version": "1.108.35",
+          "publishedAt": "2026-12-23T23:06:11.979851Z"
+        },
         {
           "version": "1.108.34",
           "publishedAt": "2026-12-23T04:55:09.988889Z"
@@ -1406,13 +1410,9 @@
         {
           "version": "1.114.1",
           "publishedAt": "2026-12-18T05:01:23.889938Z"
-        },
-        {
-          "version": "1.113.7",
-          "publishedAt": "2026-12-18T04:54:19.638576Z"
         }
       ],
-      "releasesLast90d": 130,
+      "releasesLast90d": 128,
       "dependenciesCount": 132,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/litellm/",
@@ -1469,7 +1469,7 @@
           "publishedAt": "2026-08-03T19:54:44.661022Z"
         }
       ],
-      "releasesLast90d": 4,
+      "releasesLast90d": 3,
       "dependenciesCount": 44,
       "license": "MIT License",
       "registryUrl": "https://pypi.org/project/dspy/",
@@ -1498,9 +1498,13 @@
       "migrationBefore": "@function_tool\ndef fetch_weather(city: str, units: str = \"c\") -> str: ...",
       "migrationAfter": "@function_tool(strict_mode=True)\ndef fetch_weather(city: str, units: str) -> str: ...",
       "description": "OpenAI Agents SDK",
-      "latestVersion": "0.29.0",
-      "latestPublishedAt": "2026-12-21T21:17:40.100265Z",
+      "latestVersion": "0.30.0",
+      "latestPublishedAt": "2026-12-24T08:37:02.846597Z",
       "recentVersions": [
+        {
+          "version": "0.30.0",
+          "publishedAt": "2026-12-24T08:37:02.846597Z"
+        },
         {
           "version": "0.29.0",
           "publishedAt": "2026-12-21T21:17:40.100265Z"
@@ -1520,18 +1524,14 @@
         {
           "version": "0.26.1",
           "publishedAt": "2026-11-30T18:59:38.608066Z"
-        },
-        {
-          "version": "0.26.0",
-          "publishedAt": "2026-11-24T03:24:11.153164Z"
         }
       ],
-      "releasesLast90d": 9,
+      "releasesLast90d": 10,
       "dependenciesCount": 58,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/openai-agents/",
       "githubUrl": "https://github.com/openai/openai-agents-python",
-      "installCommand": "pip install \"openai-agents==0.29.0\"",
+      "installCommand": "pip install \"openai-agents==0.30.0\"",
       "stabilityScore": 81,
       "stabilityGrade": "B"
     },
@@ -2609,7 +2609,7 @@
           "publishedAt": "2026-12-05T21:14:23.475Z"
         }
       ],
-      "releasesLast90d": 18,
+      "releasesLast90d": 16,
       "dependenciesCount": 0,
       "license": "FSL-1.1-ALv2",
       "registryUrl": "https://www.npmjs.com/package/@sentry/mcp-server",
@@ -2722,7 +2722,7 @@
           "publishedAt": "2026-12-08T23:38:52.805Z"
         }
       ],
-      "releasesLast90d": 40,
+      "releasesLast90d": 39,
       "dependenciesCount": 5,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/firecrawl-mcp",
@@ -2976,9 +2976,13 @@
       "migrationBefore": "npx @upstash/mcp-server init $EMAIL $KEY",
       "migrationAfter": "npx -y @upstash/mcp-server run $EMAIL $KEY",
       "description": "MCP server for Upstash",
-      "latestVersion": "0.5.0",
-      "latestPublishedAt": "2026-12-04T08:43:32.180Z",
+      "latestVersion": "0.5.1",
+      "latestPublishedAt": "2026-12-24T11:07:18.182Z",
       "recentVersions": [
+        {
+          "version": "0.5.1",
+          "publishedAt": "2026-12-24T11:07:18.182Z"
+        },
         {
           "version": "0.5.0",
           "publishedAt": "2026-12-04T08:43:32.180Z"
@@ -2998,18 +3002,14 @@
         {
           "version": "0.2.7",
           "publishedAt": "2026-08-13T08:01:10.992Z"
-        },
-        {
-          "version": "0.2.6",
-          "publishedAt": "2026-08-07T07:42:50.921Z"
         }
       ],
-      "releasesLast90d": 3,
+      "releasesLast90d": 4,
       "dependenciesCount": 6,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@upstash/mcp-server",
       "githubUrl": "https://github.com/upstash/mcp-server",
-      "installCommand": "npx -y @upstash/mcp-server@0.5.0",
+      "installCommand": "npx -y @upstash/mcp-server@0.5.1",
       "stabilityScore": 81,
       "stabilityGrade": "B"
     },
@@ -3839,9 +3839,13 @@
       "migrationBefore": "claude mcp add my-server -e KEY=val -- npx server",
       "migrationAfter": "claude mcp add --transport stdio my-server -e KEY=val -- npx server",
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
-      "latestVersion": "2.1.357",
-      "latestPublishedAt": "2026-12-23T02:55:03.622Z",
+      "latestVersion": "2.1.358",
+      "latestPublishedAt": "2026-12-24T03:45:46.127Z",
       "recentVersions": [
+        {
+          "version": "2.1.358",
+          "publishedAt": "2026-12-24T03:45:46.127Z"
+        },
         {
           "version": "2.1.357",
           "publishedAt": "2026-12-23T02:55:03.622Z"
@@ -3861,10 +3865,6 @@
         {
           "version": "2.1.353",
           "publishedAt": "2026-12-18T17:37:34.129Z"
-        },
-        {
-          "version": "2.1.352",
-          "publishedAt": "2026-12-17T15:32:57.374Z"
         }
       ],
       "releasesLast90d": 68,
@@ -3872,7 +3872,7 @@
       "license": "SEE LICENSE IN README.md",
       "registryUrl": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
       "githubUrl": "https://github.com/anthropics/claude-code",
-      "installCommand": "npx -y @anthropic-ai/claude-code@2.1.357",
+      "installCommand": "npx -y @anthropic-ai/claude-code@2.1.358",
       "stabilityScore": 70,
       "stabilityGrade": "C+"
     },
@@ -3922,7 +3922,7 @@
           "publishedAt": "2026-12-17T22:59:49.026Z"
         }
       ],
-      "releasesLast90d": 111,
+      "releasesLast90d": 108,
       "dependenciesCount": 0,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@openai/codex",
@@ -3951,9 +3951,13 @@
       "migrationBefore": "for await (const msg of query({ prompt: \"fix bug\", options: { allowedTools: [\"Bash\"] } })) {\n  console.log(msg);\n}",
       "migrationAfter": "for await (const msg of query({\n  prompt: \"fix bug\",\n  options: { permissionMode: \"acceptEdits\", allowedTools: [\"Bash\", \"Edit\"] }\n})) {\n  console.log(msg);\n}",
       "description": "SDK for building AI agents with Claude Code's capabilities. Programmatically interact with Claude to build autonomous agents that can understand codebases, edit files, and execute workflows.",
-      "latestVersion": "0.3.357",
-      "latestPublishedAt": "2026-12-23T02:55:00.529Z",
+      "latestVersion": "0.3.358",
+      "latestPublishedAt": "2026-12-24T03:48:44.120Z",
       "recentVersions": [
+        {
+          "version": "0.3.358",
+          "publishedAt": "2026-12-24T03:48:44.120Z"
+        },
         {
           "version": "0.3.357",
           "publishedAt": "2026-12-23T02:55:00.529Z"
@@ -3973,10 +3977,6 @@
         {
           "version": "0.3.353",
           "publishedAt": "2026-12-18T17:39:32.895Z"
-        },
-        {
-          "version": "0.3.352",
-          "publishedAt": "2026-12-17T15:29:52.711Z"
         }
       ],
       "releasesLast90d": 68,
@@ -3984,7 +3984,7 @@
       "license": "SEE LICENSE IN README.md",
       "registryUrl": "https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk",
       "githubUrl": "https://github.com/anthropics/claude-agent-sdk-typescript",
-      "installCommand": "npm install @anthropic-ai/claude-agent-sdk@0.3.357",
+      "installCommand": "npm install @anthropic-ai/claude-agent-sdk@0.3.358",
       "stabilityScore": 65,
       "stabilityGrade": "C+"
     },
@@ -4007,9 +4007,13 @@
       "migrationBefore": "const client = await experimental_createMCPClient({ transport: { type: \"sse\", url } });",
       "migrationAfter": "const client = await createMCPClient({ transport: new StreamableHTTPClientTransport(new URL(url)) });",
       "description": "Vercel AI SDK MCP Client package.",
-      "latestVersion": "2.0.121",
-      "latestPublishedAt": "2026-12-21T20:17:50.572Z",
+      "latestVersion": "2.0.122",
+      "latestPublishedAt": "2026-12-23T19:43:54.509Z",
       "recentVersions": [
+        {
+          "version": "2.0.122",
+          "publishedAt": "2026-12-23T19:43:54.509Z"
+        },
         {
           "version": "2.0.121",
           "publishedAt": "2026-12-21T20:17:50.572Z"
@@ -4029,10 +4033,6 @@
         {
           "version": "2.0.117",
           "publishedAt": "2026-12-16T16:01:39.032Z"
-        },
-        {
-          "version": "2.0.116",
-          "publishedAt": "2026-12-15T18:47:14.192Z"
         }
       ],
       "releasesLast90d": 101,
@@ -4040,7 +4040,7 @@
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@ai-sdk/mcp",
       "githubUrl": "https://github.com/vercel/ai",
-      "installCommand": "npm install @ai-sdk/mcp@2.0.121",
+      "installCommand": "npm install @ai-sdk/mcp@2.0.122",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -4177,9 +4177,13 @@
       "migrationBefore": "agent = CodeAgent(tools=[], model=HfApiModel())",
       "migrationAfter": "agent = CodeAgent(tools=[], model=InferenceClientModel(), additional_authorized_imports=[\"json\"])",
       "description": "🤗 smolagents: a barebones library for agents. Agents write python code to call tools or orchestrate other agents.",
-      "latestVersion": "1.26.1",
-      "latestPublishedAt": "2026-12-16T19:33:49.049602Z",
+      "latestVersion": "1.26.2",
+      "latestPublishedAt": "2026-12-24T09:11:50.082921Z",
       "recentVersions": [
+        {
+          "version": "1.26.2",
+          "publishedAt": "2026-12-24T09:11:50.082921Z"
+        },
         {
           "version": "1.26.1",
           "publishedAt": "2026-12-16T19:33:49.049602Z"
@@ -4199,18 +4203,14 @@
         {
           "version": "1.23.0",
           "publishedAt": "2025-11-17T14:20:26.231628Z"
-        },
-        {
-          "version": "1.22.0",
-          "publishedAt": "2025-09-25T08:42:54.205256Z"
         }
       ],
-      "releasesLast90d": 1,
+      "releasesLast90d": 2,
       "dependenciesCount": 53,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/smolagents/",
       "githubUrl": "https://github.com/huggingface/smolagents",
-      "installCommand": "pip install \"smolagents==1.26.1\"",
+      "installCommand": "pip install \"smolagents==1.26.2\"",
       "stabilityScore": 86,
       "stabilityGrade": "B+"
     },
@@ -5010,11 +5010,15 @@
         "confluence_get_page"
       ],
       "migrationBefore": "\"mcp-atlassian-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"mcp-atlassian\"]\n}",
-      "migrationAfter": "\"mcp-atlassian-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"mcp-atlassian@0.24.10\"],\n  \"env\": { \"FASTMCP_LOG_LEVEL\": \"ERROR\" }\n}",
+      "migrationAfter": "\"mcp-atlassian-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"mcp-atlassian@0.24.11\"],\n  \"env\": { \"FASTMCP_LOG_LEVEL\": \"ERROR\" }\n}",
       "description": "The Model Context Protocol (MCP) Atlassian integration is an open-source implementation that bridges Atlassian products (Jira and Confluence) with AI language models following Anthropic's MCP specification. This project enables secure, contextual AI interactions with Atlassian tools while maintaining data privacy and security. Key features include:",
-      "latestVersion": "0.24.10",
-      "latestPublishedAt": "2026-12-10T00:27:20.836925Z",
+      "latestVersion": "0.24.11",
+      "latestPublishedAt": "2026-12-23T14:06:08.234629Z",
       "recentVersions": [
+        {
+          "version": "0.24.11",
+          "publishedAt": "2026-12-23T14:06:08.234629Z"
+        },
         {
           "version": "0.24.10",
           "publishedAt": "2026-12-10T00:27:20.836925Z"
@@ -5034,18 +5038,14 @@
         {
           "version": "0.24.6",
           "publishedAt": "2026-11-16T09:59:47.892406Z"
-        },
-        {
-          "version": "0.24.5",
-          "publishedAt": "2026-11-16T04:18:09.847839Z"
         }
       ],
-      "releasesLast90d": 11,
+      "releasesLast90d": 12,
       "dependenciesCount": 30,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/mcp-atlassian/",
       "githubUrl": "https://github.com/sooperset/mcp-atlassian",
-      "installCommand": "uvx mcp-atlassian@0.24.10",
+      "installCommand": "uvx mcp-atlassian@0.24.11",
       "stabilityScore": 77,
       "stabilityGrade": "B"
     },
@@ -5322,7 +5322,7 @@
           "publishedAt": "2026-10-20T15:54:10.289618Z"
         }
       ],
-      "releasesLast90d": 13,
+      "releasesLast90d": 12,
       "dependenciesCount": 0,
       "license": "Apache-2.0",
       "registryUrl": "https://pypi.org/project/mcp-grafana/",
@@ -5404,11 +5404,19 @@
         "fetch_content"
       ],
       "migrationBefore": "\"duckduckgo-mcp-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"duckduckgo-mcp-server\"]\n}",
-      "migrationAfter": "\"duckduckgo-mcp-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"duckduckgo-mcp-server@0.7.0\"],\n  \"env\": { \"FASTMCP_LOG_LEVEL\": \"ERROR\" }\n}",
+      "migrationAfter": "\"duckduckgo-mcp-pypi\": {\n  \"command\": \"uvx\",\n  \"args\": [\"duckduckgo-mcp-server@0.8.0\"],\n  \"env\": { \"FASTMCP_LOG_LEVEL\": \"ERROR\" }\n}",
       "description": "MCP Server for searching via DuckDuckGo",
-      "latestVersion": "0.7.0",
-      "latestPublishedAt": "2026-09-04T18:32:20.447941Z",
+      "latestVersion": "0.8.0",
+      "latestPublishedAt": "2026-12-23T19:04:19.203778Z",
       "recentVersions": [
+        {
+          "version": "0.8.0",
+          "publishedAt": "2026-12-23T19:04:19.203778Z"
+        },
+        {
+          "version": "0.7.1",
+          "publishedAt": "2026-12-23T18:54:14.491888Z"
+        },
         {
           "version": "0.7.0",
           "publishedAt": "2026-09-04T18:32:20.447941Z"
@@ -5424,22 +5432,14 @@
         {
           "version": "0.5.0",
           "publishedAt": "2026-07-01T19:53:45.976211Z"
-        },
-        {
-          "version": "0.4.0",
-          "publishedAt": "2026-05-08T19:22:51.003087Z"
-        },
-        {
-          "version": "0.3.0",
-          "publishedAt": "2026-04-26T07:40:42.342936Z"
         }
       ],
-      "releasesLast90d": 0,
-      "dependenciesCount": 5,
+      "releasesLast90d": 2,
+      "dependenciesCount": 6,
       "license": "MIT",
       "registryUrl": "https://pypi.org/project/duckduckgo-mcp-server/",
       "githubUrl": "https://github.com/nickclyde/duckduckgo-mcp-server",
-      "installCommand": "uvx duckduckgo-mcp-server@0.7.0",
+      "installCommand": "uvx duckduckgo-mcp-server@0.8.0",
       "stabilityScore": 81,
       "stabilityGrade": "B"
     },
@@ -6172,7 +6172,7 @@
       "displayName": "Better-auth MCP",
       "vendor": "Better Auth",
       "githubRepo": "better-auth/better-auth",
-      "breakingSummary": "recent release v1.7.31 (up from v1.7.30) updates Developer Tools MCP tool schemas and transport handling (26 releases in last 90d). Pin exact version v1.7.31 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v1.7.32 (up from v1.7.31) updates Developer Tools MCP tool schemas and transport handling (26 releases in last 90d). Pin exact version v1.7.32 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "tools/list",
@@ -6180,11 +6180,15 @@
         "mcp"
       ],
       "migrationBefore": "\"better-auth-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@better-auth/mcp@latest\"]\n}",
-      "migrationAfter": "\"better-auth-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@better-auth/mcp@1.7.31\"]\n}",
+      "migrationAfter": "\"better-auth-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@better-auth/mcp@1.7.32\"]\n}",
       "description": "Model Context Protocol (MCP) plugin for Better Auth",
-      "latestVersion": "1.7.31",
-      "latestPublishedAt": "2026-12-18T19:08:41.562Z",
+      "latestVersion": "1.7.32",
+      "latestPublishedAt": "2026-12-23T23:25:20.789Z",
       "recentVersions": [
+        {
+          "version": "1.7.32",
+          "publishedAt": "2026-12-23T23:25:20.789Z"
+        },
         {
           "version": "1.7.31",
           "publishedAt": "2026-12-18T19:08:41.562Z"
@@ -6204,10 +6208,6 @@
         {
           "version": "1.7.27",
           "publishedAt": "2026-11-20T10:52:11.270Z"
-        },
-        {
-          "version": "1.7.26",
-          "publishedAt": "2026-11-18T17:56:45.762Z"
         }
       ],
       "releasesLast90d": 26,
@@ -6215,7 +6215,7 @@
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@better-auth/mcp",
       "githubUrl": "https://github.com/better-auth/better-auth",
-      "installCommand": "npx -y @better-auth/mcp@1.7.31",
+      "installCommand": "npx -y @better-auth/mcp@1.7.32",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -6284,7 +6284,7 @@
       "displayName": "Mcporter",
       "vendor": "openclaw",
       "githubRepo": "openclaw/mcporter",
-      "breakingSummary": "recent release v0.20.0 (up from v0.19.2) updates Developer Tools MCP tool schemas and transport handling (14 releases in last 90d). Pin exact version v0.20.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.20.1 (up from v0.20.0) updates Developer Tools MCP tool schemas and transport handling (15 releases in last 90d). Pin exact version v0.20.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "mcporter",
@@ -6292,11 +6292,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"mcporter\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcporter@latest\"]\n}",
-      "migrationAfter": "\"mcporter\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcporter@0.20.0\"]\n}",
+      "migrationAfter": "\"mcporter\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcporter@0.20.1\"]\n}",
       "description": "TypeScript runtime and CLI for connecting to configured Model Context Protocol servers.",
-      "latestVersion": "0.20.0",
-      "latestPublishedAt": "2026-12-23T04:13:08.798Z",
+      "latestVersion": "0.20.1",
+      "latestPublishedAt": "2026-12-24T04:36:38.589Z",
       "recentVersions": [
+        {
+          "version": "0.20.1",
+          "publishedAt": "2026-12-24T04:36:38.589Z"
+        },
         {
           "version": "0.20.0",
           "publishedAt": "2026-12-23T04:13:08.798Z"
@@ -6316,18 +6320,14 @@
         {
           "version": "0.18.1",
           "publishedAt": "2026-12-21T15:56:25.415Z"
-        },
-        {
-          "version": "0.18.0",
-          "publishedAt": "2026-12-09T18:08:41.628Z"
         }
       ],
-      "releasesLast90d": 14,
+      "releasesLast90d": 15,
       "dependenciesCount": 10,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/mcporter",
       "githubUrl": "https://github.com/openclaw/mcporter",
-      "installCommand": "npx -y mcporter@0.20.0",
+      "installCommand": "npx -y mcporter@0.20.1",
       "stabilityScore": 69,
       "stabilityGrade": "C+"
     },
@@ -6340,7 +6340,7 @@
       "displayName": "Lovable.dev MCP Js",
       "vendor": "Lovable.dev",
       "githubRepo": "lovablelabs/lovable",
-      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v3.7.3 (up from v3.7.2) updates Database & Backend MCP tool schemas and transport handling (22 releases in last 90d). Pin exact version v3.7.3 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v3.7.3 (up from v3.7.2) updates Database & Backend MCP tool schemas and transport handling (20 releases in last 90d). Pin exact version v3.7.3 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "lovable-mcp-check",
@@ -6379,7 +6379,7 @@
           "publishedAt": "2026-12-09T08:47:13.413Z"
         }
       ],
-      "releasesLast90d": 22,
+      "releasesLast90d": 20,
       "dependenciesCount": 7,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@lovable.dev/mcp-js",
@@ -6733,7 +6733,7 @@
       "displayName": "Zereight MCP Gitlab",
       "vendor": "Zereight",
       "githubRepo": "zereight/gitlab-mcp",
-      "breakingSummary": "recent release v3.4.3 (up from v3.4.2) updates Developer Tools MCP tool schemas and transport handling (57 releases in last 90d). Pin exact version v3.4.3 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v3.5.1 (up from v3.5.0) updates Developer Tools MCP tool schemas and transport handling (59 releases in last 90d). Pin exact version v3.5.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp-gitlab",
@@ -6742,11 +6742,19 @@
         "tools/call"
       ],
       "migrationBefore": "\"zereight-mcp-gitlab\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@zereight/mcp-gitlab@latest\"]\n}",
-      "migrationAfter": "\"zereight-mcp-gitlab\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@zereight/mcp-gitlab@3.4.3\"]\n}",
+      "migrationAfter": "\"zereight-mcp-gitlab\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@zereight/mcp-gitlab@3.5.1\"]\n}",
       "description": "GitLab MCP server for projects, merge requests, issues, pipelines, wiki, releases, and more",
-      "latestVersion": "3.4.3",
-      "latestPublishedAt": "2026-12-22T12:43:19.903Z",
+      "latestVersion": "3.5.1",
+      "latestPublishedAt": "2026-12-24T13:25:35.870Z",
       "recentVersions": [
+        {
+          "version": "3.5.1",
+          "publishedAt": "2026-12-24T13:25:35.870Z"
+        },
+        {
+          "version": "3.5.0",
+          "publishedAt": "2026-12-23T16:57:17.784Z"
+        },
         {
           "version": "3.4.3",
           "publishedAt": "2026-12-22T12:43:19.903Z"
@@ -6762,22 +6770,14 @@
         {
           "version": "3.4.0",
           "publishedAt": "2026-12-17T16:52:36.496Z"
-        },
-        {
-          "version": "3.3.1",
-          "publishedAt": "2026-12-16T15:12:52.116Z"
-        },
-        {
-          "version": "3.3.0",
-          "publishedAt": "2026-12-15T18:31:07.180Z"
         }
       ],
-      "releasesLast90d": 57,
+      "releasesLast90d": 59,
       "dependenciesCount": 21,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@zereight/mcp-gitlab",
       "githubUrl": "https://github.com/zereight/gitlab-mcp",
-      "installCommand": "npx -y @zereight/mcp-gitlab@3.4.3",
+      "installCommand": "npx -y @zereight/mcp-gitlab@3.5.1",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -6846,7 +6846,7 @@
       "displayName": "Azure-devops MCP",
       "vendor": "Azure Devops",
       "githubRepo": "microsoft/azure-devops-mcp",
-      "breakingSummary": "Built on MCP SDK (1.32.0); recent release v2.11.1 (up from v2.11.1-nightly.20261221) updates Cloud & Infra MCP tool schemas and transport handling (92 releases in last 90d). Pin exact version v2.11.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (1.32.0); recent release v2.11.1 (up from v2.11.1-nightly.20261222) updates Cloud & Infra MCP tool schemas and transport handling (92 releases in last 90d). Pin exact version v2.11.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp-server-azuredevops",
@@ -6859,6 +6859,10 @@
       "latestVersion": "2.11.1",
       "latestPublishedAt": "2026-11-26T20:54:36.439Z",
       "recentVersions": [
+        {
+          "version": "2.11.1-nightly.20261223",
+          "publishedAt": "2026-12-23T22:09:02.915Z"
+        },
         {
           "version": "2.11.1-nightly.20261222",
           "publishedAt": "2026-12-22T22:08:50.854Z"
@@ -6878,10 +6882,6 @@
         {
           "version": "2.11.1-nightly.20261218",
           "publishedAt": "2026-12-18T22:08:38.419Z"
-        },
-        {
-          "version": "2.11.1-nightly.20261217",
-          "publishedAt": "2026-12-17T22:10:25.777Z"
         }
       ],
       "releasesLast90d": 92,
@@ -7114,7 +7114,7 @@
       "displayName": "Sap-ux Fiori MCP Server",
       "vendor": "Sap Ux",
       "githubRepo": "SAP/open-ux-tools",
-      "breakingSummary": "recent release v1.18.19 (up from v1.18.18) updates Design & UI MCP tool schemas and transport handling (49 releases in last 90d). Pin exact version v1.18.19 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v1.18.19 (up from v1.18.18) updates Design & UI MCP tool schemas and transport handling (48 releases in last 90d). Pin exact version v1.18.19 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "fiori-mcp",
@@ -7152,7 +7152,7 @@
           "publishedAt": "2026-12-09T13:34:42.757Z"
         }
       ],
-      "releasesLast90d": 49,
+      "releasesLast90d": 48,
       "dependenciesCount": 0,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@sap-ux/fiori-mcp-server",
@@ -7170,7 +7170,7 @@
       "displayName": "Tanstack Ai MCP",
       "vendor": "Tanstack",
       "githubRepo": "TanStack/ai",
-      "breakingSummary": "recent release v1.5.1 (up from v1.5.0) updates MCP Bridge & Transport tool schemas and transport handling (22 releases in last 90d). Pin exact version v1.5.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v1.5.2 (up from v1.5.1) updates MCP Bridge & Transport tool schemas and transport handling (22 releases in last 90d). Pin exact version v1.5.2 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "tanstack-ai-mcp",
@@ -7178,11 +7178,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"tanstack-ai-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@tanstack/ai-mcp@latest\"]\n}",
-      "migrationAfter": "\"tanstack-ai-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@tanstack/ai-mcp@1.5.1\"]\n}",
+      "migrationAfter": "\"tanstack-ai-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@tanstack/ai-mcp@1.5.2\"]\n}",
       "description": "Host-side Model Context Protocol client for TanStack AI: discover and run MCP server tools, resources, and prompts in any adapter's chat() loop, with generated end-to-end types.",
-      "latestVersion": "1.5.1",
-      "latestPublishedAt": "2026-12-23T04:30:02.817Z",
+      "latestVersion": "1.5.2",
+      "latestPublishedAt": "2026-12-23T15:36:03.298Z",
       "recentVersions": [
+        {
+          "version": "1.5.2",
+          "publishedAt": "2026-12-23T15:36:03.298Z"
+        },
         {
           "version": "1.5.1",
           "publishedAt": "2026-12-23T04:30:02.817Z"
@@ -7202,10 +7206,6 @@
         {
           "version": "1.3.5",
           "publishedAt": "2026-12-08T10:18:12.964Z"
-        },
-        {
-          "version": "1.3.3",
-          "publishedAt": "2026-11-30T12:10:34.142Z"
         }
       ],
       "releasesLast90d": 22,
@@ -7213,7 +7213,7 @@
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@tanstack/ai-mcp",
       "githubUrl": "https://github.com/TanStack/ai",
-      "installCommand": "npx -y @tanstack/ai-mcp@1.5.1",
+      "installCommand": "npx -y @tanstack/ai-mcp@1.5.2",
       "stabilityScore": 82,
       "stabilityGrade": "B+"
     },
@@ -7226,7 +7226,7 @@
       "displayName": "Ui5 MCP Server",
       "vendor": "Ui5",
       "githubRepo": "UI5/mcp-server",
-      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v0.3.3 (up from v0.3.2) updates Design & UI MCP tool schemas and transport handling (3 releases in last 90d). Pin exact version v0.3.3 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v0.3.3 (up from v0.3.2) updates Design & UI MCP tool schemas and transport handling (2 releases in last 90d). Pin exact version v0.3.3 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "ui5mcp",
@@ -7264,7 +7264,7 @@
           "publishedAt": "2026-09-09T12:07:47.860Z"
         }
       ],
-      "releasesLast90d": 3,
+      "releasesLast90d": 2,
       "dependenciesCount": 15,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@ui5/mcp-server",
@@ -7885,7 +7885,7 @@
       "displayName": "Softeria Ms 365 MCP Server",
       "vendor": "Softeria",
       "githubRepo": "Softeria/ms-365-mcp-server",
-      "breakingSummary": "recent release v0.207.4 (up from v0.207.3) updates Productivity & Docs MCP tool schemas and transport handling (112 releases in last 90d). Pin exact version v0.207.4 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.207.6 (up from v0.207.5) updates Productivity & Docs MCP tool schemas and transport handling (111 releases in last 90d). Pin exact version v0.207.6 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "ms-365-mcp-server",
@@ -7893,11 +7893,19 @@
         "tools/call"
       ],
       "migrationBefore": "\"softeria-ms-365-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@softeria/ms-365-mcp-server@latest\"]\n}",
-      "migrationAfter": "\"softeria-ms-365-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@softeria/ms-365-mcp-server@0.207.4\"]\n}",
+      "migrationAfter": "\"softeria-ms-365-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@softeria/ms-365-mcp-server@0.207.6\"]\n}",
       "description": "A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Office services through the Graph API",
-      "latestVersion": "0.207.4",
-      "latestPublishedAt": "2026-12-23T10:13:08.429Z",
+      "latestVersion": "0.207.6",
+      "latestPublishedAt": "2026-12-24T09:21:50.969Z",
       "recentVersions": [
+        {
+          "version": "0.207.6",
+          "publishedAt": "2026-12-24T09:21:50.969Z"
+        },
+        {
+          "version": "0.207.5",
+          "publishedAt": "2026-12-24T09:02:52.264Z"
+        },
         {
           "version": "0.207.4",
           "publishedAt": "2026-12-23T10:13:08.429Z"
@@ -7913,22 +7921,14 @@
         {
           "version": "0.207.1",
           "publishedAt": "2026-12-19T10:26:11.202Z"
-        },
-        {
-          "version": "0.207.0",
-          "publishedAt": "2026-12-17T10:13:21.935Z"
-        },
-        {
-          "version": "0.206.2",
-          "publishedAt": "2026-12-16T21:12:17.318Z"
         }
       ],
-      "releasesLast90d": 112,
+      "releasesLast90d": 111,
       "dependenciesCount": 14,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@softeria/ms-365-mcp-server",
       "githubUrl": "https://github.com/Softeria/ms-365-mcp-server",
-      "installCommand": "npx -y @softeria/ms-365-mcp-server@0.207.4",
+      "installCommand": "npx -y @softeria/ms-365-mcp-server@0.207.6",
       "stabilityScore": 65,
       "stabilityGrade": "C+"
     },
@@ -7941,7 +7941,7 @@
       "displayName": "Kubb MCP",
       "vendor": "Kubb",
       "githubRepo": "kubb-labs/kubb",
-      "breakingSummary": "recent release v5.31.0 (up from v5.30.1) updates Developer Tools MCP tool schemas and transport handling (121 releases in last 90d). Pin exact version v5.31.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v5.31.0 (up from v5.30.1) updates Developer Tools MCP tool schemas and transport handling (120 releases in last 90d). Pin exact version v5.31.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "kubb-mcp",
@@ -7979,7 +7979,7 @@
           "publishedAt": "2026-12-01T13:27:46.983Z"
         }
       ],
-      "releasesLast90d": 121,
+      "releasesLast90d": 120,
       "dependenciesCount": 7,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@kubb/mcp",
@@ -8053,7 +8053,7 @@
       "displayName": "Hostinger MCP",
       "vendor": "Hostinger",
       "githubRepo": "hostinger/api-mcp-server",
-      "breakingSummary": "recent release v13.1.0 (up from v13.0.1) updates Developer Tools MCP tool schemas and transport handling (373 releases in last 90d). Pin exact version v13.1.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v13.1.1 (up from v13.1.0) updates Developer Tools MCP tool schemas and transport handling (373 releases in last 90d). Pin exact version v13.1.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp",
@@ -8062,11 +8062,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"hostinger-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@hostinger/mcp@latest\"]\n}",
-      "migrationAfter": "\"hostinger-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@hostinger/mcp@13.1.0\"]\n}",
+      "migrationAfter": "\"hostinger-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@hostinger/mcp@13.1.1\"]\n}",
       "description": "Manage Hostinger domains, hosting and VPS. Hosted server: mcp.hostinger.com (OAuth).",
-      "latestVersion": "13.1.0",
-      "latestPublishedAt": "2026-12-23T12:59:23.933Z",
+      "latestVersion": "13.1.1",
+      "latestPublishedAt": "2026-12-23T14:47:48.373Z",
       "recentVersions": [
+        {
+          "version": "13.1.1",
+          "publishedAt": "2026-12-23T14:47:48.373Z"
+        },
         {
           "version": "13.1.0",
           "publishedAt": "2026-12-23T12:59:23.933Z"
@@ -8086,10 +8090,6 @@
         {
           "version": "12.8.0",
           "publishedAt": "2026-12-23T08:26:09.125Z"
-        },
-        {
-          "version": "12.7.2",
-          "publishedAt": "2026-12-23T08:12:00.284Z"
         }
       ],
       "releasesLast90d": 373,
@@ -8097,7 +8097,7 @@
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@hostinger/mcp",
       "githubUrl": "https://github.com/hostinger/api-mcp-server",
-      "installCommand": "npx -y @hostinger/mcp@13.1.0",
+      "installCommand": "npx -y @hostinger/mcp@13.1.1",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -8278,7 +8278,7 @@
       "displayName": "Mastra MCP Docs Server",
       "vendor": "Mastra",
       "githubRepo": "mastra-ai/mastra",
-      "breakingSummary": "recent release v1.4.3 (up from v1.4.2) updates Developer Tools MCP tool schemas and transport handling (50 releases in last 90d). Pin exact version v1.4.3 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v1.4.3 (up from v1.4.2) updates Developer Tools MCP tool schemas and transport handling (49 releases in last 90d). Pin exact version v1.4.3 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp-docs-server",
@@ -8316,7 +8316,7 @@
           "publishedAt": "2026-12-02T12:19:28.145Z"
         }
       ],
-      "releasesLast90d": 50,
+      "releasesLast90d": 49,
       "dependenciesCount": 5,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@mastra/mcp-docs-server",
@@ -8822,7 +8822,7 @@
       "displayName": "Productbrain MCP",
       "vendor": "Productbrain",
       "githubRepo": "synergyai-os/productbrain",
-      "breakingSummary": "recent release v0.0.1-beta.18696 (up from v0.0.1-beta.18692) updates Developer Tools MCP tool schemas and transport handling (1671 releases in last 90d). Pin exact version v0.0.1-beta.18696 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.0.1-beta.18758 (up from v0.0.1-beta.18753) updates Developer Tools MCP tool schemas and transport handling (1654 releases in last 90d). Pin exact version v0.0.1-beta.18758 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "mcp",
@@ -8831,42 +8831,42 @@
         "tools/call"
       ],
       "migrationBefore": "\"productbrain-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@productbrain/mcp@latest\"]\n}",
-      "migrationAfter": "\"productbrain-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@productbrain/mcp@0.0.1-beta.18696\"]\n}",
+      "migrationAfter": "\"productbrain-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@productbrain/mcp@0.0.1-beta.18758\"]\n}",
       "description": "Product Brain - MCP server for AI-assisted product knowledge management",
-      "latestVersion": "0.0.1-beta.18696",
-      "latestPublishedAt": "2026-12-23T13:12:41.013Z",
+      "latestVersion": "0.0.1-beta.18758",
+      "latestPublishedAt": "2026-12-24T13:02:23.969Z",
       "recentVersions": [
         {
-          "version": "0.0.1-beta.18696",
-          "publishedAt": "2026-12-23T13:12:41.013Z"
+          "version": "0.0.1-beta.18758",
+          "publishedAt": "2026-12-24T13:02:23.969Z"
         },
         {
-          "version": "0.0.1-beta.18692",
-          "publishedAt": "2026-12-23T12:10:59.644Z"
+          "version": "0.0.1-beta.18753",
+          "publishedAt": "2026-12-24T12:05:54.879Z"
         },
         {
-          "version": "0.0.1-beta.18689",
-          "publishedAt": "2026-12-23T12:02:01.470Z"
+          "version": "0.0.1-beta.18749",
+          "publishedAt": "2026-12-24T10:19:20.670Z"
         },
         {
-          "version": "0.0.1-beta.18685",
-          "publishedAt": "2026-12-23T11:42:19.426Z"
+          "version": "0.0.1-beta.18745",
+          "publishedAt": "2026-12-24T09:08:55.833Z"
         },
         {
-          "version": "0.0.1-beta.18679",
-          "publishedAt": "2026-12-23T10:47:32.241Z"
+          "version": "0.0.1-beta.18738",
+          "publishedAt": "2026-12-23T22:09:06.100Z"
         },
         {
-          "version": "0.0.1-beta.18674",
-          "publishedAt": "2026-12-23T10:11:17.522Z"
+          "version": "0.0.1-beta.18735",
+          "publishedAt": "2026-12-23T21:51:42.943Z"
         }
       ],
-      "releasesLast90d": 1671,
+      "releasesLast90d": 1654,
       "dependenciesCount": 7,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@productbrain/mcp",
       "githubUrl": "https://github.com/synergyai-os/productbrain",
-      "installCommand": "npx -y @productbrain/mcp@0.0.1-beta.18696",
+      "installCommand": "npx -y @productbrain/mcp@0.0.1-beta.18758",
       "stabilityScore": 65,
       "stabilityGrade": "C+"
     },
@@ -8879,7 +8879,7 @@
       "displayName": "Mcpjam SDK",
       "vendor": "Mcpjam",
       "githubRepo": "MCPJam/inspector",
-      "breakingSummary": "recent release v12.9.0 (up from v12.8.0) updates MCP DevTool / Inspector tool schemas and transport handling (44 releases in last 90d). Pin exact version v12.9.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v12.9.0 (up from v12.8.0) updates MCP DevTool / Inspector tool schemas and transport handling (42 releases in last 90d). Pin exact version v12.9.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "tools/list",
@@ -8917,7 +8917,7 @@
           "publishedAt": "2026-12-09T09:27:30.190Z"
         }
       ],
-      "releasesLast90d": 44,
+      "releasesLast90d": 42,
       "dependenciesCount": 25,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@mcpjam/sdk",
@@ -9091,7 +9091,7 @@
       "displayName": "Comfyui MCP",
       "vendor": "artokun",
       "githubRepo": "artokun/comfyui-mcp",
-      "breakingSummary": "Built on MCP SDK (~1.32.3); recent release v1.2.1 (up from v1.2.0) updates Developer Tools MCP tool schemas and transport handling (16 releases in last 90d). Pin exact version v1.2.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (~1.32.3); recent release v1.2.6 (up from v1.2.5) updates Developer Tools MCP tool schemas and transport handling (21 releases in last 90d). Pin exact version v1.2.6 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "comfyui-mcp",
@@ -9099,42 +9099,42 @@
         "tools/call"
       ],
       "migrationBefore": "\"comfyui-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"comfyui-mcp@latest\"]\n}",
-      "migrationAfter": "\"comfyui-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"comfyui-mcp@1.2.1\"]\n}",
+      "migrationAfter": "\"comfyui-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"comfyui-mcp@1.2.6\"]\n}",
       "description": "Local-first, agent-native control plane for ComfyUI - MCP server + autonomous sidebar agent that drives your live graph in natural language on ANY LLM: Claude/ChatGPT/Gemini on your subscription (no API key), free local models via Ollama (fully offline),",
-      "latestVersion": "1.2.1",
-      "latestPublishedAt": "2026-12-23T07:46:02.814Z",
+      "latestVersion": "1.2.6",
+      "latestPublishedAt": "2026-12-24T02:08:19.940Z",
       "recentVersions": [
+        {
+          "version": "1.2.6",
+          "publishedAt": "2026-12-24T02:08:19.940Z"
+        },
+        {
+          "version": "1.2.5",
+          "publishedAt": "2026-12-23T20:37:07.468Z"
+        },
+        {
+          "version": "1.2.4",
+          "publishedAt": "2026-12-23T19:31:31.127Z"
+        },
+        {
+          "version": "1.2.3",
+          "publishedAt": "2026-12-23T17:27:16.547Z"
+        },
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-23T15:10:30.451Z"
+        },
         {
           "version": "1.2.1",
           "publishedAt": "2026-12-23T07:46:02.814Z"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-23T02:54:25.680Z"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-22T03:33:15.450Z"
-        },
-        {
-          "version": "1.0.1",
-          "publishedAt": "2026-12-19T09:07:15.537Z"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-12-18T17:41:10.966Z"
-        },
-        {
-          "version": "0.52.214",
-          "publishedAt": "2026-12-16T06:28:15.718Z"
         }
       ],
-      "releasesLast90d": 16,
+      "releasesLast90d": 21,
       "dependenciesCount": 10,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/comfyui-mcp",
       "githubUrl": "https://github.com/artokun/comfyui-mcp",
-      "installCommand": "npx -y comfyui-mcp@1.2.1",
+      "installCommand": "npx -y comfyui-mcp@1.2.6",
       "stabilityScore": 74,
       "stabilityGrade": "C+"
     },
@@ -9371,7 +9371,7 @@
       "displayName": "Drawio MCP",
       "vendor": "Drawio",
       "githubRepo": "jgraph/drawio-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.27.1); recent release v1.15.2 (up from v1.15.1) updates Design & UI MCP tool schemas and transport handling (16 releases in last 90d). Pin exact version v1.15.2 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.27.1); recent release v1.15.3 (up from v1.15.2) updates Design & UI MCP tool schemas and transport handling (17 releases in last 90d). Pin exact version v1.15.3 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "drawio-mcp",
@@ -9379,11 +9379,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"drawio-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@drawio/mcp@latest\"]\n}",
-      "migrationAfter": "\"drawio-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@drawio/mcp@1.15.2\"]\n}",
+      "migrationAfter": "\"drawio-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@drawio/mcp@1.15.3\"]\n}",
       "description": "Official draw.io MCP server for LLMs - Open diagrams in draw.io editor",
-      "latestVersion": "1.15.2",
-      "latestPublishedAt": "2026-12-20T13:13:55.907Z",
+      "latestVersion": "1.15.3",
+      "latestPublishedAt": "2026-12-23T17:27:54.791Z",
       "recentVersions": [
+        {
+          "version": "1.15.3",
+          "publishedAt": "2026-12-23T17:27:54.791Z"
+        },
         {
           "version": "1.15.2",
           "publishedAt": "2026-12-20T13:13:55.907Z"
@@ -9403,18 +9407,14 @@
         {
           "version": "1.13.2",
           "publishedAt": "2026-12-04T13:44:50.969Z"
-        },
-        {
-          "version": "1.13.1",
-          "publishedAt": "2026-11-23T21:50:59.972Z"
         }
       ],
-      "releasesLast90d": 16,
+      "releasesLast90d": 17,
       "dependenciesCount": 5,
-      "license": "Apache-2.0",
+      "license": "AGPL-3.0-only",
       "registryUrl": "https://www.npmjs.com/package/@drawio/mcp",
       "githubUrl": "https://github.com/jgraph/drawio-mcp",
-      "installCommand": "npx -y @drawio/mcp@1.15.2",
+      "installCommand": "npx -y @drawio/mcp@1.15.3",
       "stabilityScore": 82,
       "stabilityGrade": "B+"
     },
@@ -9535,7 +9535,7 @@
       "displayName": "Cloudbase MCP",
       "vendor": "Cloudbase",
       "githubRepo": "TencentCloudBase/CloudBase-AI-Toolkit",
-      "breakingSummary": "recent release v2.39.2 (up from v2.39.1) updates Database & Backend MCP tool schemas and transport handling (25 releases in last 90d). Pin exact version v2.39.2 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v2.40.0 (up from v2.39.2) updates Database & Backend MCP tool schemas and transport handling (26 releases in last 90d). Pin exact version v2.40.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "cloudbase-mcp",
@@ -9543,11 +9543,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"cloudbase-cloudbase-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@cloudbase/cloudbase-mcp@latest\"]\n}",
-      "migrationAfter": "\"cloudbase-cloudbase-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@cloudbase/cloudbase-mcp@2.39.2\"]\n}",
+      "migrationAfter": "\"cloudbase-cloudbase-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@cloudbase/cloudbase-mcp@2.40.0\"]\n}",
       "description": "CloudBase MCP Server - operate Tencent CloudBase (database, auth, functions, storage, hosting) from AI coding tools via the Model Context Protocol. Part of CloudBase AI Toolkit.",
-      "latestVersion": "2.39.2",
-      "latestPublishedAt": "2026-12-20T14:54:51.784Z",
+      "latestVersion": "2.40.0",
+      "latestPublishedAt": "2026-12-24T12:10:33.727Z",
       "recentVersions": [
+        {
+          "version": "2.40.0",
+          "publishedAt": "2026-12-24T12:10:33.727Z"
+        },
         {
           "version": "2.39.2",
           "publishedAt": "2026-12-20T14:54:51.784Z"
@@ -9567,20 +9571,16 @@
         {
           "version": "2.38.3",
           "publishedAt": "2026-12-04T13:12:27.156Z"
-        },
-        {
-          "version": "2.38.2",
-          "publishedAt": "2026-12-04T10:52:07.012Z"
         }
       ],
-      "releasesLast90d": 25,
+      "releasesLast90d": 26,
       "dependenciesCount": 0,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@cloudbase/cloudbase-mcp",
       "githubUrl": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit",
-      "installCommand": "npx -y @cloudbase/cloudbase-mcp@2.39.2",
-      "stabilityScore": 82,
-      "stabilityGrade": "B+"
+      "installCommand": "npx -y @cloudbase/cloudbase-mcp@2.40.0",
+      "stabilityScore": 78,
+      "stabilityGrade": "B"
     },
     {
       "slug": "brave-brave-search-mcp-server",
@@ -9815,7 +9815,7 @@
       "displayName": "Transcend-io MCP",
       "vendor": "Transcend Io",
       "githubRepo": "transcend-io/tools",
-      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v2.6.9 (up from v2.6.8) updates Developer Tools MCP tool schemas and transport handling (32 releases in last 90d). Pin exact version v2.6.9 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v2.7.0 (up from v2.6.12) updates Developer Tools MCP tool schemas and transport handling (35 releases in last 90d). Pin exact version v2.7.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "transcend-mcp",
@@ -9823,11 +9823,27 @@
         "tools/call"
       ],
       "migrationBefore": "\"transcend-io-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@transcend-io/mcp@latest\"]\n}",
-      "migrationAfter": "\"transcend-io-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@transcend-io/mcp@2.6.9\"]\n}",
+      "migrationAfter": "\"transcend-io-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@transcend-io/mcp@2.7.0\"]\n}",
       "description": "Transcend MCP Server - unified server with all domain tools.",
-      "latestVersion": "2.6.9",
-      "latestPublishedAt": "2026-12-22T15:44:01.387Z",
+      "latestVersion": "2.7.0",
+      "latestPublishedAt": "2026-12-24T00:45:59.529Z",
       "recentVersions": [
+        {
+          "version": "2.7.0",
+          "publishedAt": "2026-12-24T00:45:59.529Z"
+        },
+        {
+          "version": "2.6.12",
+          "publishedAt": "2026-12-23T20:45:04.609Z"
+        },
+        {
+          "version": "2.6.11",
+          "publishedAt": "2026-12-23T17:59:34.288Z"
+        },
+        {
+          "version": "2.6.10",
+          "publishedAt": "2026-12-23T17:33:08.603Z"
+        },
         {
           "version": "2.6.9",
           "publishedAt": "2026-12-22T15:44:01.387Z"
@@ -9835,30 +9851,14 @@
         {
           "version": "2.6.8",
           "publishedAt": "2026-12-18T02:56:20.572Z"
-        },
-        {
-          "version": "2.6.7",
-          "publishedAt": "2026-12-17T19:11:47.615Z"
-        },
-        {
-          "version": "2.6.6",
-          "publishedAt": "2026-12-17T18:46:20.321Z"
-        },
-        {
-          "version": "2.6.5",
-          "publishedAt": "2026-12-17T04:05:57.295Z"
-        },
-        {
-          "version": "2.6.4",
-          "publishedAt": "2026-12-16T18:23:40.127Z"
         }
       ],
-      "releasesLast90d": 32,
+      "releasesLast90d": 35,
       "dependenciesCount": 16,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@transcend-io/mcp",
       "githubUrl": "https://github.com/transcend-io/tools",
-      "installCommand": "npx -y @transcend-io/mcp@2.6.9",
+      "installCommand": "npx -y @transcend-io/mcp@2.7.0",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -9871,7 +9871,7 @@
       "displayName": "Browserstack MCP Server",
       "vendor": "Browserstack",
       "githubRepo": "browserstack/mcp-server",
-      "breakingSummary": "Built on MCP SDK (^1.31.0); recent release v2.11.1 (up from v2.11.0) updates Browser Automation MCP tool schemas and transport handling (40 releases in last 90d). Pin exact version v2.11.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.31.0); recent release v2.12.0 (up from v2.11.1) updates Browser Automation MCP tool schemas and transport handling (41 releases in last 90d). Pin exact version v2.12.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "browserstack-mcp-server",
@@ -9879,11 +9879,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"browserstack-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@browserstack/mcp-server@latest\"]\n}",
-      "migrationAfter": "\"browserstack-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@browserstack/mcp-server@2.11.1\"]\n}",
+      "migrationAfter": "\"browserstack-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@browserstack/mcp-server@2.12.0\"]\n}",
       "description": "BrowserStack's Official MCP Server",
-      "latestVersion": "2.11.1",
-      "latestPublishedAt": "2026-12-22T15:15:37.495Z",
+      "latestVersion": "2.12.0",
+      "latestPublishedAt": "2026-12-23T14:21:21.163Z",
       "recentVersions": [
+        {
+          "version": "2.12.0",
+          "publishedAt": "2026-12-23T14:21:21.163Z"
+        },
         {
           "version": "2.11.1",
           "publishedAt": "2026-12-22T15:15:37.495Z"
@@ -9903,18 +9907,14 @@
         {
           "version": "2.10.0",
           "publishedAt": "2026-12-15T06:58:13.978Z"
-        },
-        {
-          "version": "2.9.3",
-          "publishedAt": "2026-12-10T15:11:35.773Z"
         }
       ],
-      "releasesLast90d": 40,
+      "releasesLast90d": 41,
       "dependenciesCount": 14,
       "license": "AGPL-3.0-only",
       "registryUrl": "https://www.npmjs.com/package/@browserstack/mcp-server",
       "githubUrl": "https://github.com/browserstack/mcp-server",
-      "installCommand": "npx -y @browserstack/mcp-server@2.11.1",
+      "installCommand": "npx -y @browserstack/mcp-server@2.12.0",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -10743,7 +10743,7 @@
       "displayName": "Aashari MCP Server Atlassian Jira",
       "vendor": "Aashari",
       "githubRepo": "aashari/mcp-server-atlassian-jira",
-      "breakingSummary": "Built on MCP SDK (^1.23.0); recent release v3.3.0 (up from v3.2.1) updates Search & Research MCP tool schemas and transport handling (0 releases in last 90d). Pin exact version v3.3.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.3); recent release v3.3.1 (up from v3.3.0) updates Search & Research MCP tool schemas and transport handling (1 releases in last 90d). Pin exact version v3.3.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp-atlassian-jira",
@@ -10751,11 +10751,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"aashari-mcp-server-atlassian-jira\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-jira@latest\"]\n}",
-      "migrationAfter": "\"aashari-mcp-server-atlassian-jira\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-jira@3.3.0\"]\n}",
+      "migrationAfter": "\"aashari-mcp-server-atlassian-jira\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-jira@3.3.1\"]\n}",
       "description": "Node.js/TypeScript MCP server for Atlassian Jira. Equips AI systems (LLMs) with tools to list/get projects, search/get issues (using JQL/ID), and view dev info (commits, PRs). Connects AI capabilities directly into Jira project management and issue tracki",
-      "latestVersion": "3.3.0",
-      "latestPublishedAt": "2025-12-03T06:43:40.876Z",
+      "latestVersion": "3.3.1",
+      "latestPublishedAt": "2026-12-24T08:33:51.528Z",
       "recentVersions": [
+        {
+          "version": "3.3.1",
+          "publishedAt": "2026-12-24T08:33:51.528Z"
+        },
         {
           "version": "3.3.0",
           "publishedAt": "2025-12-03T06:43:40.876Z"
@@ -10775,18 +10779,14 @@
         {
           "version": "3.0.0",
           "publishedAt": "2025-11-28T07:38:39.310Z"
-        },
-        {
-          "version": "2.1.1",
-          "publishedAt": "2025-09-09T06:47:20.718Z"
         }
       ],
-      "releasesLast90d": 0,
+      "releasesLast90d": 1,
       "dependenciesCount": 9,
       "license": "ISC",
       "registryUrl": "https://www.npmjs.com/package/@aashari/mcp-server-atlassian-jira",
       "githubUrl": "https://github.com/aashari/mcp-server-atlassian-jira",
-      "installCommand": "npx -y @aashari/mcp-server-atlassian-jira@3.3.0",
+      "installCommand": "npx -y @aashari/mcp-server-atlassian-jira@3.3.1",
       "stabilityScore": 86,
       "stabilityGrade": "B+"
     },
@@ -11012,7 +11012,7 @@
       "displayName": "MCP From Openapi",
       "vendor": "agentfront",
       "githubRepo": "agentfront/mcp-from-openapi",
-      "breakingSummary": "recent release v2.11.1 (up from v2.11.0) updates MCP Bridge & Transport tool schemas and transport handling (8 releases in last 90d). Pin exact version v2.11.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v2.11.2 (up from v2.11.1) updates MCP Bridge & Transport tool schemas and transport handling (9 releases in last 90d). Pin exact version v2.11.2 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "tools/list",
@@ -11020,11 +11020,15 @@
         "mcp-from-openapi"
       ],
       "migrationBefore": "\"mcp-from-openapi\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcp-from-openapi@latest\"]\n}",
-      "migrationAfter": "\"mcp-from-openapi\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcp-from-openapi@2.11.1\"]\n}",
+      "migrationAfter": "\"mcp-from-openapi\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"mcp-from-openapi@2.11.2\"]\n}",
       "description": "Production-ready library for converting OpenAPI specifications into MCP tool definitions",
-      "latestVersion": "2.11.1",
-      "latestPublishedAt": "2026-12-23T12:34:37.699Z",
+      "latestVersion": "2.11.2",
+      "latestPublishedAt": "2026-12-24T03:17:02.728Z",
       "recentVersions": [
+        {
+          "version": "2.11.2",
+          "publishedAt": "2026-12-24T03:17:02.728Z"
+        },
         {
           "version": "2.11.1",
           "publishedAt": "2026-12-23T12:34:37.699Z"
@@ -11044,18 +11048,14 @@
         {
           "version": "2.9.2",
           "publishedAt": "2026-11-12T13:32:34.356Z"
-        },
-        {
-          "version": "2.9.1",
-          "publishedAt": "2026-10-20T03:46:37.813Z"
         }
       ],
-      "releasesLast90d": 8,
+      "releasesLast90d": 9,
       "dependenciesCount": 3,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/mcp-from-openapi",
       "githubUrl": "https://github.com/agentfront/mcp-from-openapi",
-      "installCommand": "npx -y mcp-from-openapi@2.11.1",
+      "installCommand": "npx -y mcp-from-openapi@2.11.2",
       "stabilityScore": 86,
       "stabilityGrade": "B+"
     },
@@ -11068,7 +11068,7 @@
       "displayName": "Openapi MCP Generator",
       "vendor": "harsha-iiiv",
       "githubRepo": "harsha-iiiv/openapi-mcp-generator",
-      "breakingSummary": "recent release v5.0.1 (up from v5.0.0) updates MCP Bridge & Transport tool schemas and transport handling (4 releases in last 90d). Pin exact version v5.0.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v5.0.1 (up from v5.0.0) updates MCP Bridge & Transport tool schemas and transport handling (3 releases in last 90d). Pin exact version v5.0.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "openapi-mcp-generator",
@@ -11106,7 +11106,7 @@
           "publishedAt": "2026-06-14T22:47:06.858Z"
         }
       ],
-      "releasesLast90d": 4,
+      "releasesLast90d": 3,
       "dependenciesCount": 3,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/openapi-mcp-generator",
@@ -11328,7 +11328,7 @@
       "displayName": "Backlog MCP Server",
       "vendor": "nulab",
       "githubRepo": "nulab/backlog-mcp-server",
-      "breakingSummary": "recent release v0.26.0 (up from v0.25.0) updates Productivity & Docs MCP tool schemas and transport handling (18 releases in last 90d). Pin exact version v0.26.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.26.1 (up from v0.26.0) updates Productivity & Docs MCP tool schemas and transport handling (19 releases in last 90d). Pin exact version v0.26.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "backlog-mcp-server",
@@ -11336,11 +11336,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"backlog-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"backlog-mcp-server@latest\"]\n}",
-      "migrationAfter": "\"backlog-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"backlog-mcp-server@0.26.0\"]\n}",
+      "migrationAfter": "\"backlog-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"backlog-mcp-server@0.26.1\"]\n}",
       "description": "!MIT License ![Build](https://github.com/nulab/ba",
-      "latestVersion": "0.26.0",
-      "latestPublishedAt": "2026-12-23T04:06:06.499Z",
+      "latestVersion": "0.26.1",
+      "latestPublishedAt": "2026-12-24T05:04:34.661Z",
       "recentVersions": [
+        {
+          "version": "0.26.1",
+          "publishedAt": "2026-12-24T05:04:34.661Z"
+        },
         {
           "version": "0.26.0",
           "publishedAt": "2026-12-23T04:06:06.499Z"
@@ -11360,18 +11364,14 @@
         {
           "version": "0.24.1",
           "publishedAt": "2026-12-02T11:21:58.950Z"
-        },
-        {
-          "version": "0.24.0",
-          "publishedAt": "2026-11-30T02:45:17.780Z"
         }
       ],
-      "releasesLast90d": 18,
+      "releasesLast90d": 19,
       "dependenciesCount": 10,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/backlog-mcp-server",
       "githubUrl": "https://github.com/nulab/backlog-mcp-server",
-      "installCommand": "npx -y backlog-mcp-server@0.26.0",
+      "installCommand": "npx -y backlog-mcp-server@0.26.1",
       "stabilityScore": 69,
       "stabilityGrade": "C+"
     },
@@ -11384,7 +11384,7 @@
       "displayName": "Freee MCP",
       "vendor": "freee",
       "githubRepo": "freee/freee-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v0.42.0 (up from v0.41.1) updates Payments & FinTech MCP tool schemas and transport handling (40 releases in last 90d). Pin exact version v0.42.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v0.43.0 (up from v0.42.0) updates Payments & FinTech MCP tool schemas and transport handling (40 releases in last 90d). Pin exact version v0.43.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "freee-mcp",
@@ -11393,11 +11393,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"freee-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"freee-mcp@latest\"]\n}",
-      "migrationAfter": "\"freee-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"freee-mcp@0.42.0\"]\n}",
+      "migrationAfter": "\"freee-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"freee-mcp@0.43.0\"]\n}",
       "description": "Model Context Protocol (MCP) server for freee API integration",
-      "latestVersion": "0.42.0",
-      "latestPublishedAt": "2026-12-22T02:19:04.599Z",
+      "latestVersion": "0.43.0",
+      "latestPublishedAt": "2026-12-24T01:21:19.726Z",
       "recentVersions": [
+        {
+          "version": "0.43.0",
+          "publishedAt": "2026-12-24T01:21:19.726Z"
+        },
         {
           "version": "0.42.0",
           "publishedAt": "2026-12-22T02:19:04.599Z"
@@ -11417,10 +11421,6 @@
         {
           "version": "0.39.7",
           "publishedAt": "2026-12-15T03:26:27.161Z"
-        },
-        {
-          "version": "0.39.6",
-          "publishedAt": "2026-12-10T04:31:30.232Z"
         }
       ],
       "releasesLast90d": 40,
@@ -11428,7 +11428,7 @@
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/freee-mcp",
       "githubUrl": "https://github.com/freee/freee-mcp",
-      "installCommand": "npx -y freee-mcp@0.42.0",
+      "installCommand": "npx -y freee-mcp@0.43.0",
       "stabilityScore": 65,
       "stabilityGrade": "C+"
     },
@@ -11441,7 +11441,7 @@
       "displayName": "Togglhq MCP",
       "vendor": "Togglhq",
       "githubRepo": "toggl/toggl-mcp",
-      "breakingSummary": "recent release v1.15.2 (up from v1.15.1) updates Developer Tools MCP tool schemas and transport handling (553 releases in last 90d). Pin exact version v1.15.2 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v1.15.2 (up from v1.15.1) updates Developer Tools MCP tool schemas and transport handling (545 releases in last 90d). Pin exact version v1.15.2 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp",
@@ -11480,7 +11480,7 @@
           "publishedAt": "2026-11-25T13:58:44.461Z"
         }
       ],
-      "releasesLast90d": 553,
+      "releasesLast90d": 545,
       "dependenciesCount": 2,
       "license": "UNLICENSED",
       "registryUrl": "https://www.npmjs.com/package/@togglhq/mcp",
@@ -11822,7 +11822,7 @@
       "displayName": "Alisaitteke Photoshop MCP",
       "vendor": "Alisaitteke",
       "githubRepo": "alisaitteke/photoshop-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.0.4); recent release v1.7.38 (up from v1.7.37) updates Design & UI MCP tool schemas and transport handling (17 releases in last 90d). Pin exact version v1.7.38 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.0.4); recent release v1.7.39 (up from v1.7.38) updates Design & UI MCP tool schemas and transport handling (17 releases in last 90d). Pin exact version v1.7.39 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "ui",
@@ -11831,11 +11831,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"alisaitteke-photoshop-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@alisaitteke/photoshop-mcp@latest\"]\n}",
-      "migrationAfter": "\"alisaitteke-photoshop-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@alisaitteke/photoshop-mcp@1.7.38\"]\n}",
+      "migrationAfter": "\"alisaitteke-photoshop-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@alisaitteke/photoshop-mcp@1.7.39\"]\n}",
       "description": "MCP server for Adobe Photoshop - 128 tools (generative AI + recipes), standalone web UI. Control Photoshop from Cursor, Claude, or natural language.",
-      "latestVersion": "1.7.38",
-      "latestPublishedAt": "2026-11-10T13:36:13.669Z",
+      "latestVersion": "1.7.39",
+      "latestPublishedAt": "2026-12-23T18:37:47.172Z",
       "recentVersions": [
+        {
+          "version": "1.7.39",
+          "publishedAt": "2026-12-23T18:37:47.172Z"
+        },
         {
           "version": "1.7.38",
           "publishedAt": "2026-11-10T13:36:13.669Z"
@@ -11855,10 +11859,6 @@
         {
           "version": "1.7.34",
           "publishedAt": "2026-10-08T09:09:26.536Z"
-        },
-        {
-          "version": "1.7.33",
-          "publishedAt": "2026-10-05T10:16:30.746Z"
         }
       ],
       "releasesLast90d": 17,
@@ -11866,7 +11866,7 @@
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@alisaitteke/photoshop-mcp",
       "githubUrl": "https://github.com/alisaitteke/photoshop-mcp",
-      "installCommand": "npx -y @alisaitteke/photoshop-mcp@1.7.38",
+      "installCommand": "npx -y @alisaitteke/photoshop-mcp@1.7.39",
       "stabilityScore": 82,
       "stabilityGrade": "B+"
     },
@@ -12376,7 +12376,7 @@
       "displayName": "SSH MCP",
       "vendor": "tufantunc",
       "githubRepo": "tufantunc/ssh-mcp",
-      "breakingSummary": "recent release v2.35.0 (up from v2.34.0) updates Cloud & Infra MCP tool schemas and transport handling (34 releases in last 90d). Pin exact version v2.35.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v2.35.0 (up from v2.34.0) updates Cloud & Infra MCP tool schemas and transport handling (33 releases in last 90d). Pin exact version v2.35.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "ssh-mcp",
@@ -12414,7 +12414,7 @@
           "publishedAt": "2026-12-03T19:47:30.179Z"
         }
       ],
-      "releasesLast90d": 34,
+      "releasesLast90d": 33,
       "dependenciesCount": 10,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/ssh-mcp",
@@ -12432,7 +12432,7 @@
       "displayName": "Dbx-app MCP Server",
       "vendor": "Dbx App",
       "githubRepo": "t8y2/dbx",
-      "breakingSummary": "recent release v0.4.155 (up from v0.4.154) updates Database & Backend MCP tool schemas and transport handling (57 releases in last 90d). Pin exact version v0.4.155 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.4.155 (up from v0.4.154) updates Database & Backend MCP tool schemas and transport handling (56 releases in last 90d). Pin exact version v0.4.155 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "mcp-server",
@@ -12471,7 +12471,7 @@
           "publishedAt": "2026-12-09T04:40:02.192Z"
         }
       ],
-      "releasesLast90d": 57,
+      "releasesLast90d": 56,
       "dependenciesCount": 0,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@dbx-app/mcp-server",
@@ -12601,7 +12601,7 @@
       "displayName": "Heroku MCP Server",
       "vendor": "Heroku",
       "githubRepo": "heroku/heroku-mcp-server",
-      "breakingSummary": "Built on MCP SDK (^1.26.0); recent release v1.3.0 (up from v1.2.15) updates Cloud & Infra MCP tool schemas and transport handling (8 releases in last 90d). Pin exact version v1.3.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.26.0); recent release v1.3.0 (up from v1.2.15) updates Cloud & Infra MCP tool schemas and transport handling (7 releases in last 90d). Pin exact version v1.3.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "heroku-mcp-server",
@@ -12639,7 +12639,7 @@
           "publishedAt": "2026-10-06T18:21:47.199Z"
         }
       ],
-      "releasesLast90d": 8,
+      "releasesLast90d": 7,
       "dependenciesCount": 8,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@heroku/mcp-server",
@@ -12657,7 +12657,7 @@
       "displayName": "Appium MCP",
       "vendor": "appium",
       "githubRepo": "appium/appium-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.22.0); recent release v3.4.1 (up from v3.4.0) updates Browser Automation MCP tool schemas and transport handling (51 releases in last 90d). Pin exact version v3.4.1 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.22.0); recent release v3.4.2 (up from v3.4.1) updates Browser Automation MCP tool schemas and transport handling (51 releases in last 90d). Pin exact version v3.4.2 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "appium-mcp",
@@ -12665,11 +12665,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"appium-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"appium-mcp@latest\"]\n}",
-      "migrationAfter": "\"appium-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"appium-mcp@3.4.1\"]\n}",
+      "migrationAfter": "\"appium-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"appium-mcp@3.4.2\"]\n}",
       "description": "Intelligent MCP server providing AI assistants with powerful tools and resources for Appium mobile automation",
-      "latestVersion": "3.4.1",
-      "latestPublishedAt": "2026-12-22T08:44:15.276Z",
+      "latestVersion": "3.4.2",
+      "latestPublishedAt": "2026-12-24T06:44:32.869Z",
       "recentVersions": [
+        {
+          "version": "3.4.2",
+          "publishedAt": "2026-12-24T06:44:32.869Z"
+        },
         {
           "version": "3.4.1",
           "publishedAt": "2026-12-22T08:44:15.276Z"
@@ -12689,10 +12693,6 @@
         {
           "version": "3.3.10",
           "publishedAt": "2026-12-21T04:59:44.820Z"
-        },
-        {
-          "version": "3.3.9",
-          "publishedAt": "2026-12-21T04:06:04.407Z"
         }
       ],
       "releasesLast90d": 51,
@@ -12700,7 +12700,7 @@
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/appium-mcp",
       "githubUrl": "https://github.com/appium/appium-mcp",
-      "installCommand": "npx -y appium-mcp@3.4.1",
+      "installCommand": "npx -y appium-mcp@3.4.2",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -12769,7 +12769,7 @@
       "displayName": "Davinci Resolve MCP",
       "vendor": "samuelgursky",
       "githubRepo": "samuelgursky/davinci-resolve-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.32.3); recent release v11.9.0 (up from v11.8.0) updates Developer Tools MCP tool schemas and transport handling (232 releases in last 90d). Pin exact version v11.9.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.3); recent release v11.11.2 (up from v11.11.1) updates Developer Tools MCP tool schemas and transport handling (236 releases in last 90d). Pin exact version v11.11.2 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "davinci-resolve-cli",
@@ -12778,11 +12778,27 @@
         "tools/call"
       ],
       "migrationBefore": "\"davinci-resolve-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"davinci-resolve-mcp@latest\"]\n}",
-      "migrationAfter": "\"davinci-resolve-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"davinci-resolve-mcp@11.9.0\"]\n}",
+      "migrationAfter": "\"davinci-resolve-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"davinci-resolve-mcp@11.11.2\"]\n}",
       "description": "NPM bootstrapper for the DaVinci Resolve MCP Server.",
-      "latestVersion": "11.9.0",
-      "latestPublishedAt": "2026-12-23T13:04:31.267Z",
+      "latestVersion": "11.11.2",
+      "latestPublishedAt": "2026-12-24T13:23:53.813Z",
       "recentVersions": [
+        {
+          "version": "11.11.2",
+          "publishedAt": "2026-12-24T13:23:53.813Z"
+        },
+        {
+          "version": "11.11.1",
+          "publishedAt": "2026-12-24T12:05:29.014Z"
+        },
+        {
+          "version": "11.11.0",
+          "publishedAt": "2026-12-23T23:09:41.146Z"
+        },
+        {
+          "version": "11.10.0",
+          "publishedAt": "2026-12-23T17:42:20.055Z"
+        },
         {
           "version": "11.9.0",
           "publishedAt": "2026-12-23T13:04:31.267Z"
@@ -12790,30 +12806,14 @@
         {
           "version": "11.8.0",
           "publishedAt": "2026-12-23T11:04:22.720Z"
-        },
-        {
-          "version": "11.7.1",
-          "publishedAt": "2026-12-23T09:51:02.848Z"
-        },
-        {
-          "version": "11.7.0",
-          "publishedAt": "2026-12-22T13:54:49.065Z"
-        },
-        {
-          "version": "11.6.1",
-          "publishedAt": "2026-12-22T13:23:42.892Z"
-        },
-        {
-          "version": "11.6.0",
-          "publishedAt": "2026-12-19T11:25:50.075Z"
         }
       ],
-      "releasesLast90d": 232,
+      "releasesLast90d": 236,
       "dependenciesCount": 7,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/davinci-resolve-mcp",
       "githubUrl": "https://github.com/samuelgursky/davinci-resolve-mcp",
-      "installCommand": "npx -y davinci-resolve-mcp@11.9.0",
+      "installCommand": "npx -y davinci-resolve-mcp@11.11.2",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -12938,7 +12938,7 @@
       "displayName": "Agentistics MCP",
       "vendor": "Agentistics",
       "githubRepo": "agentistics/agentistics",
-      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v2.268.2 (up from v2.268.1) updates Developer Tools MCP tool schemas and transport handling (458 releases in last 90d). Pin exact version v2.268.2 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.29.0); recent release v2.270.0 (up from v2.269.0) updates Developer Tools MCP tool schemas and transport handling (460 releases in last 90d). Pin exact version v2.270.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "agentistics-mcp",
@@ -12946,11 +12946,19 @@
         "tools/call"
       ],
       "migrationBefore": "\"agentistics-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@agentistics/mcp@latest\"]\n}",
-      "migrationAfter": "\"agentistics-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@agentistics/mcp@2.268.2\"]\n}",
+      "migrationAfter": "\"agentistics-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@agentistics/mcp@2.270.0\"]\n}",
       "description": "Agentistics MCP server - Claude Code analytics for Claude Desktop and Claude Code",
-      "latestVersion": "2.268.2",
-      "latestPublishedAt": "2026-12-22T22:15:42.767Z",
+      "latestVersion": "2.270.0",
+      "latestPublishedAt": "2026-12-24T03:16:11.760Z",
       "recentVersions": [
+        {
+          "version": "2.270.0",
+          "publishedAt": "2026-12-24T03:16:11.760Z"
+        },
+        {
+          "version": "2.269.0",
+          "publishedAt": "2026-12-23T18:33:50.747Z"
+        },
         {
           "version": "2.268.2",
           "publishedAt": "2026-12-22T22:15:42.767Z"
@@ -12966,22 +12974,14 @@
         {
           "version": "2.267.10",
           "publishedAt": "2026-12-22T01:55:22.523Z"
-        },
-        {
-          "version": "2.267.9",
-          "publishedAt": "2026-12-21T18:16:01.662Z"
-        },
-        {
-          "version": "2.267.8",
-          "publishedAt": "2026-12-21T11:20:50.124Z"
         }
       ],
-      "releasesLast90d": 458,
+      "releasesLast90d": 460,
       "dependenciesCount": 1,
       "license": "FSL-1.1-ALv2",
       "registryUrl": "https://www.npmjs.com/package/@agentistics/mcp",
       "githubUrl": "https://github.com/agentistics/agentistics",
-      "installCommand": "npx -y @agentistics/mcp@2.268.2",
+      "installCommand": "npx -y @agentistics/mcp@2.270.0",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -13106,7 +13106,7 @@
       "displayName": "Aashari MCP Server Atlassian Confluence",
       "vendor": "Aashari",
       "githubRepo": "aashari/mcp-server-atlassian-confluence",
-      "breakingSummary": "Built on MCP SDK (^1.23.0); recent release v3.3.0 (up from v3.2.1) updates Search & Research MCP tool schemas and transport handling (0 releases in last 90d). Pin exact version v3.3.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.3); recent release v3.3.1 (up from v3.3.0) updates Search & Research MCP tool schemas and transport handling (1 releases in last 90d). Pin exact version v3.3.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "mcp-atlassian-confluence",
@@ -13114,11 +13114,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"aashari-mcp-server-atlassian-confluence\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-confluence@latest\"]\n}",
-      "migrationAfter": "\"aashari-mcp-server-atlassian-confluence\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-confluence@3.3.0\"]\n}",
+      "migrationAfter": "\"aashari-mcp-server-atlassian-confluence\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aashari/mcp-server-atlassian-confluence@3.3.1\"]\n}",
       "description": "Node.js/TypeScript MCP server for Atlassian Confluence. Provides tools enabling AI systems (LLMs) to list/get spaces & pages (content formatted as Markdown) and search via CQL. Connects AI seamlessly to Confluence knowledge bases using the standard MCP in",
-      "latestVersion": "3.3.0",
-      "latestPublishedAt": "2025-12-03T06:43:41.304Z",
+      "latestVersion": "3.3.1",
+      "latestPublishedAt": "2026-12-24T08:34:14.645Z",
       "recentVersions": [
+        {
+          "version": "3.3.1",
+          "publishedAt": "2026-12-24T08:34:14.645Z"
+        },
         {
           "version": "3.3.0",
           "publishedAt": "2025-12-03T06:43:41.304Z"
@@ -13138,18 +13142,14 @@
         {
           "version": "3.0.0",
           "publishedAt": "2025-11-28T08:13:23.025Z"
-        },
-        {
-          "version": "2.1.1",
-          "publishedAt": "2025-09-09T06:47:29.599Z"
         }
       ],
-      "releasesLast90d": 0,
+      "releasesLast90d": 1,
       "dependenciesCount": 9,
       "license": "ISC",
       "registryUrl": "https://www.npmjs.com/package/@aashari/mcp-server-atlassian-confluence",
       "githubUrl": "https://github.com/aashari/mcp-server-atlassian-confluence",
-      "installCommand": "npx -y @aashari/mcp-server-atlassian-confluence@3.3.0",
+      "installCommand": "npx -y @aashari/mcp-server-atlassian-confluence@3.3.1",
       "stabilityScore": 86,
       "stabilityGrade": "B+"
     },
@@ -13275,7 +13275,7 @@
       "displayName": "Apple Notes MCP",
       "vendor": "sweetrb",
       "githubRepo": "sweetrb/apple-notes-mcp",
-      "breakingSummary": "Built on MCP SDK (^1.31.0); recent release v2.16.18 (up from v2.16.17) updates Search & Research MCP tool schemas and transport handling (68 releases in last 90d). Pin exact version v2.16.18 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.31.0); recent release v2.16.18 (up from v2.16.17) updates Search & Research MCP tool schemas and transport handling (51 releases in last 90d). Pin exact version v2.16.18 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "apple-notes-mcp",
@@ -13313,7 +13313,7 @@
           "publishedAt": "2026-11-30T23:46:00.996Z"
         }
       ],
-      "releasesLast90d": 68,
+      "releasesLast90d": 51,
       "dependenciesCount": 3,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/apple-notes-mcp",
@@ -13435,7 +13435,7 @@
       "displayName": "Qase MCP Server",
       "vendor": "Qase",
       "githubRepo": "qase-tms/qase-mcp-server",
-      "breakingSummary": "recent release v4.3.0 (up from v4.2.1) updates Developer Tools MCP tool schemas and transport handling (41 releases in last 90d). Pin exact version v4.3.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v4.3.0 (up from v4.2.1) updates Developer Tools MCP tool schemas and transport handling (37 releases in last 90d). Pin exact version v4.3.0 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "qase-mcp-server",
@@ -13473,7 +13473,7 @@
           "publishedAt": "2026-12-10T15:02:03.370Z"
         }
       ],
-      "releasesLast90d": 41,
+      "releasesLast90d": 37,
       "dependenciesCount": 15,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@qase/mcp-server",
@@ -13547,7 +13547,7 @@
       "displayName": "Rigour-labs MCP",
       "vendor": "Rigour Labs",
       "githubRepo": "rigour-labs/rigour",
-      "breakingSummary": "Built on MCP SDK (^1.32.1); recent release v7.6.0 (up from v7.5.1) updates Developer Tools MCP tool schemas and transport handling (75 releases in last 90d). Pin exact version v7.6.0 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.1); recent release v7.6.1 (up from v7.6.0) updates Developer Tools MCP tool schemas and transport handling (75 releases in last 90d). Pin exact version v7.6.1 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "rigour-mcp",
@@ -13555,11 +13555,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"rigour-labs-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@rigour-labs/mcp@latest\"]\n}",
-      "migrationAfter": "\"rigour-labs-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@rigour-labs/mcp@7.6.0\"]\n}",
+      "migrationAfter": "\"rigour-labs-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@rigour-labs/mcp@7.6.1\"]\n}",
       "description": "Rigour briefs your coding agent before it edits, using your team's own review history.",
-      "latestVersion": "7.6.0",
-      "latestPublishedAt": "2026-12-21T11:33:19.391Z",
+      "latestVersion": "7.6.1",
+      "latestPublishedAt": "2026-12-24T11:43:54.768Z",
       "recentVersions": [
+        {
+          "version": "7.6.1",
+          "publishedAt": "2026-12-24T11:43:54.768Z"
+        },
         {
           "version": "7.6.0",
           "publishedAt": "2026-12-21T11:33:19.391Z"
@@ -13579,10 +13583,6 @@
         {
           "version": "7.4.3",
           "publishedAt": "2026-12-14T15:14:23.659Z"
-        },
-        {
-          "version": "7.4.2",
-          "publishedAt": "2026-12-10T19:34:05.201Z"
         }
       ],
       "releasesLast90d": 75,
@@ -13590,7 +13590,7 @@
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/@rigour-labs/mcp",
       "githubUrl": "https://github.com/rigour-labs/rigour",
-      "installCommand": "npx -y @rigour-labs/mcp@7.6.0",
+      "installCommand": "npx -y @rigour-labs/mcp@7.6.1",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
@@ -13772,7 +13772,7 @@
       "displayName": "Aventurevc MCP Server",
       "vendor": "Aventurevc",
       "githubRepo": "aventurevc/aventure-mcp",
-      "breakingSummary": "recent release v0.8.664 (up from v0.8.663) updates Search & Research MCP tool schemas and transport handling (610 releases in last 90d). Pin exact version v0.8.664 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v0.8.670 (up from v0.8.669) updates Search & Research MCP tool schemas and transport handling (613 releases in last 90d). Pin exact version v0.8.670 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "aventure-mcp",
@@ -13781,42 +13781,42 @@
         "tools/call"
       ],
       "migrationBefore": "\"aventurevc-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aventurevc/mcp-server@latest\"]\n}",
-      "migrationAfter": "\"aventurevc-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aventurevc/mcp-server@0.8.664\"]\n}",
+      "migrationAfter": "\"aventurevc-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@aventurevc/mcp-server@0.8.670\"]\n}",
       "description": "MCP server that gives AI assistants access to aVenture research data on companies, people, funding, and news.",
-      "latestVersion": "0.8.664",
-      "latestPublishedAt": "2026-12-23T08:21:35.873Z",
+      "latestVersion": "0.8.670",
+      "latestPublishedAt": "2026-12-24T08:44:47.530Z",
       "recentVersions": [
         {
-          "version": "0.8.664",
-          "publishedAt": "2026-12-23T08:21:35.873Z"
+          "version": "0.8.670",
+          "publishedAt": "2026-12-24T08:44:47.530Z"
         },
         {
-          "version": "0.8.663",
-          "publishedAt": "2026-12-23T06:27:09.746Z"
+          "version": "0.8.669",
+          "publishedAt": "2026-12-24T07:00:20.910Z"
         },
         {
-          "version": "0.8.662",
-          "publishedAt": "2026-12-23T05:42:02.540Z"
+          "version": "0.8.668",
+          "publishedAt": "2026-12-24T03:30:08.605Z"
         },
         {
-          "version": "0.8.661",
-          "publishedAt": "2026-12-22T22:29:15.961Z"
+          "version": "0.8.667",
+          "publishedAt": "2026-12-24T02:03:17.597Z"
         },
         {
-          "version": "0.8.660",
-          "publishedAt": "2026-12-22T21:27:02.698Z"
+          "version": "0.8.666",
+          "publishedAt": "2026-12-24T00:10:47.687Z"
         },
         {
-          "version": "0.8.659",
-          "publishedAt": "2026-12-22T20:17:08.728Z"
+          "version": "0.8.665",
+          "publishedAt": "2026-12-23T23:27:57.404Z"
         }
       ],
-      "releasesLast90d": 610,
+      "releasesLast90d": 613,
       "dependenciesCount": 0,
       "license": "Apache-2.0",
       "registryUrl": "https://www.npmjs.com/package/@aventurevc/mcp-server",
       "githubUrl": "https://github.com/aventurevc/aventure-mcp",
-      "installCommand": "npx -y @aventurevc/mcp-server@0.8.664",
+      "installCommand": "npx -y @aventurevc/mcp-server@0.8.670",
       "stabilityScore": 65,
       "stabilityGrade": "C+"
     },
@@ -13829,7 +13829,7 @@
       "displayName": "Knip MCP",
       "vendor": "Knip",
       "githubRepo": "webpro-nl/knip",
-      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v0.0.43 (up from v0.0.42) updates MCP DevTool / Inspector tool schemas and transport handling (7 releases in last 90d). Pin exact version v0.0.43 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "Built on MCP SDK (^1.32.2); recent release v0.0.44 (up from v0.0.43) updates MCP DevTool / Inspector tool schemas and transport handling (8 releases in last 90d). Pin exact version v0.0.44 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "high",
       "affectedSymbols": [
         "knip-mcp",
@@ -13837,11 +13837,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"knip-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@knip/mcp@latest\"]\n}",
-      "migrationAfter": "\"knip-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@knip/mcp@0.0.43\"]\n}",
+      "migrationAfter": "\"knip-mcp\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"@knip/mcp@0.0.44\"]\n}",
       "description": "Knip MCP Server",
-      "latestVersion": "0.0.43",
-      "latestPublishedAt": "2026-12-19T13:21:45.481Z",
+      "latestVersion": "0.0.44",
+      "latestPublishedAt": "2026-12-23T18:16:24.385Z",
       "recentVersions": [
+        {
+          "version": "0.0.44",
+          "publishedAt": "2026-12-23T18:16:24.385Z"
+        },
         {
           "version": "0.0.43",
           "publishedAt": "2026-12-19T13:21:45.481Z"
@@ -13861,18 +13865,14 @@
         {
           "version": "0.0.39",
           "publishedAt": "2026-11-20T11:44:38.919Z"
-        },
-        {
-          "version": "0.0.38",
-          "publishedAt": "2026-11-11T07:57:09.373Z"
         }
       ],
-      "releasesLast90d": 7,
+      "releasesLast90d": 8,
       "dependenciesCount": 3,
       "license": "ISC",
       "registryUrl": "https://www.npmjs.com/package/@knip/mcp",
       "githubUrl": "https://github.com/webpro-nl/knip",
-      "installCommand": "npx -y @knip/mcp@0.0.43",
+      "installCommand": "npx -y @knip/mcp@0.0.44",
       "stabilityScore": 73,
       "stabilityGrade": "C+"
     },
@@ -14101,7 +14101,7 @@
       "displayName": "Brightspace MCP Server",
       "vendor": "RohanMuppa",
       "githubRepo": "RohanMuppa/brightspace-mcp-server",
-      "breakingSummary": "recent release v8.3.6 (up from v8.3.1) updates Developer Tools MCP tool schemas and transport handling (244 releases in last 90d). Pin exact version v8.3.6 in .mcp.json to avoid silent parameter drift.",
+      "breakingSummary": "recent release v8.3.7 (up from v8.3.6) updates Developer Tools MCP tool schemas and transport handling (241 releases in last 90d). Pin exact version v8.3.7 in .mcp.json to avoid silent parameter drift.",
       "schemaDriftRisk": "medium",
       "affectedSymbols": [
         "brightspace-auth",
@@ -14110,11 +14110,15 @@
         "tools/call"
       ],
       "migrationBefore": "\"brightspace-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"brightspace-mcp-server@latest\"]\n}",
-      "migrationAfter": "\"brightspace-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"brightspace-mcp-server@8.3.6\"]\n}",
+      "migrationAfter": "\"brightspace-mcp-server\": {\n  \"command\": \"npx\",\n  \"args\": [\"-y\", \"brightspace-mcp-server@8.3.7\"]\n}",
       "description": "MCP server for Brightspace (D2L). Check grades, due dates, assignments, announcements, syllabus, rosters and more via Claude, ChatGPT, Cursor, Windsurf, or any MCP client.",
-      "latestVersion": "8.3.6",
-      "latestPublishedAt": "2026-12-23T00:59:27.431Z",
+      "latestVersion": "8.3.7",
+      "latestPublishedAt": "2026-12-24T00:06:59.895Z",
       "recentVersions": [
+        {
+          "version": "8.3.7",
+          "publishedAt": "2026-12-24T00:06:59.895Z"
+        },
         {
           "version": "8.3.6",
           "publishedAt": "2026-12-23T00:59:27.431Z"
@@ -14134,18 +14138,14 @@
         {
           "version": "8.1.4",
           "publishedAt": "2026-12-13T16:38:42.465Z"
-        },
-        {
-          "version": "8.1.3",
-          "publishedAt": "2026-12-13T15:03:54.444Z"
         }
       ],
-      "releasesLast90d": 244,
+      "releasesLast90d": 241,
       "dependenciesCount": 12,
       "license": "MIT",
       "registryUrl": "https://www.npmjs.com/package/brightspace-mcp-server",
       "githubUrl": "https://github.com/RohanMuppa/brightspace-mcp-server",
-      "installCommand": "npx -y brightspace-mcp-server@8.3.6",
+      "installCommand": "npx -y brightspace-mcp-server@8.3.7",
       "stabilityScore": 78,
       "stabilityGrade": "B"
     },
